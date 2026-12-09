@@ -1,0 +1,29 @@
+{
+  "updated": "2026-12-09T16:57:45.706Z",
+  "site": "https://florindev.ro",
+  "lists": {
+    "ro": "https://florindev.ro/produse/",
+    "en": "https://florindev.ro/products/"
+  },
+  "pages": [
+    {
+      "id": "outno",
+      "slug": "outno",
+      "kind": "product",
+      "name": {
+        "ro": "Outno",
+        "en": "Outno"
+      },
+      "urls": {
+        "ro": "https://florindev.ro/produse/outno/",
+        "en": "https://florindev.ro/products/outno/"
+      },
+      "platforms": [
+        "Windows"
+      ],
+      "hash": "m9umx2wuxi",
+      "firstPublished": "2026-12-09T16:57:45.706Z",
+      "lastPublished": "2026-12-09T16:57:45.706Z"
+    }
+  ]
+}
