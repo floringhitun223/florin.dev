@@ -106,10 +106,10 @@
     <priority>0.4</priority>
   </url>
   <url>
-    <loc>https://florindev.ro/tehnologie/html/</loc>
+    <loc>https://florindev.ro/tehnologie/javascript/</loc>
     <lastmod>2026-12-13</lastmod>
-    <xhtml:link rel="alternate" hreflang="ro" href="https://florindev.ro/tehnologie/html/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://florindev.ro/en/technology/html/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://florindev.ro/tehnologie/javascript/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://florindev.ro/en/technology/javascript/"/>
     <priority>0.4</priority>
   </url>
   <url>
@@ -127,10 +127,10 @@
     <priority>0.4</priority>
   </url>
   <url>
-    <loc>https://florindev.ro/tehnologie/javascript/</loc>
+    <loc>https://florindev.ro/tehnologie/html/</loc>
     <lastmod>2026-12-13</lastmod>
-    <xhtml:link rel="alternate" hreflang="ro" href="https://florindev.ro/tehnologie/javascript/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://florindev.ro/en/technology/javascript/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://florindev.ro/tehnologie/html/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://florindev.ro/en/technology/html/"/>
     <priority>0.4</priority>
   </url>
   <url>
@@ -239,10 +239,10 @@
     <priority>0.4</priority>
   </url>
   <url>
-    <loc>https://florindev.ro/en/technology/html/</loc>
+    <loc>https://florindev.ro/en/technology/javascript/</loc>
     <lastmod>2026-12-13</lastmod>
-    <xhtml:link rel="alternate" hreflang="ro" href="https://florindev.ro/tehnologie/html/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://florindev.ro/en/technology/html/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://florindev.ro/tehnologie/javascript/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://florindev.ro/en/technology/javascript/"/>
     <priority>0.4</priority>
   </url>
   <url>
@@ -260,10 +260,10 @@
     <priority>0.4</priority>
   </url>
   <url>
-    <loc>https://florindev.ro/en/technology/javascript/</loc>
+    <loc>https://florindev.ro/en/technology/html/</loc>
     <lastmod>2026-12-13</lastmod>
-    <xhtml:link rel="alternate" hreflang="ro" href="https://florindev.ro/tehnologie/javascript/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://florindev.ro/en/technology/javascript/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://florindev.ro/tehnologie/html/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://florindev.ro/en/technology/html/"/>
     <priority>0.4</priority>
   </url>
 </urlset>
