@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="ro" data-theme="dark" data-cards="bordered" data-buttons="solid" data-nav="blur" data-hero="split">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https:; media-src 'self' blob: https:; connect-src 'self' https://vast-chimp-3549.florinnghitun.deno.net https://api.github.com https://raw.githubusercontent.com https://github.com https://objects.githubusercontent.com https://release-assets.githubusercontent.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; manifest-src 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cordova · FlorinDev</title>
+<meta name="description" content="Apache Cordova Ce este Cordova? Cordova este un framework open source care îți permite să creezi aplicații mobile folosind HTML, CSS și JavaScript . Cordova este dezvoltat de Apac…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://florindev.ro/tehnologie/cordova/">
+<link rel="alternate" hreflang="ro" href="https://florindev.ro/tehnologie/cordova/">
+<link rel="alternate" hreflang="en" href="https://florindev.ro/en/technology/cordova/">
+<link rel="alternate" hreflang="x-default" href="https://florindev.ro/tehnologie/cordova/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="FlorinDev">
+<meta property="og:title" content="Cordova · FlorinDev"><meta property="og:description" content="Apache Cordova Ce este Cordova? Cordova este un framework open source care îți permite să creezi aplicații mobile folosind HTML, CSS și JavaScript . Cordova este dezvoltat de Apac…"><meta property="og:url" content="https://florindev.ro/tehnologie/cordova/">
+<meta property="og:image" content="https://florindev.ro/og-image.jpg"><meta name="twitter:image" content="https://florindev.ro/og-image.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#15140f">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="manifest" href="/site.webmanifest">
+<link rel="stylesheet" href="/vendor/fonts/schibsted.css"><link rel="stylesheet" href="/vendor/fonts/fonts.css">
+<link rel="stylesheet" href="/assets/site.css?v=397bcc1c4d"><link rel="stylesheet" href="/assets/theme.css?v=fclz53"><link rel="stylesheet" href="/vendor/hljs/github-dark.min.css">
+<script type="application/json" id="fd-cfg">{"lang":"ro","deno":"https://vast-chimp-3549.florinnghitun.deno.net","ga":"G-X72TVMETLR","gate":5,"support":{"paypal":"https://paypal.me/daron12980","kofi":"https://ko-fi.com/floringhitun"},"counts":true,"legal":{"privacy":{"v":"1.02","at":1791107514,"url":"/confidentialitate/","note":""},"terms":{"v":"1.02","at":1791107528,"url":"/termeni/","note":""}},"privacyUrl":"/confidentialitate/","backTop":true,"langs":["ro","en"],"primary":"ro","auto":true,"homes":{"ro":"/","en":"/en/"},"page":"tech","id":"cordova","alt":{"ro":"/tehnologie/cordova/","en":"/en/technology/cordova/"}}</script>
+<script src="/assets/site.js?v=397bcc1c4d" defer></script>
+</head>
+<body class="" data-page="tech">
+<a class="skip-link" href="#main">Sari la conținut</a>
+<div class="titlebar"><div class="tb-title">FlorinDev - florindev.ro</div><div class="tb-social" id="tb-social"><a class="tb-social-btn" href="https://github.com/floringhitun223" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg></a><a class="tb-social-btn" href="https://discord.com/users/snailman12" target="_blank" rel="noopener" title="Discord" aria-label="Discord"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057c.002.022.015.043.031.056a19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03z"/></svg></a><a class="tb-social-btn" href="https://www.youtube.com/@tommy-verceti223" target="_blank" rel="noopener" title="YouTube" aria-label="YouTube"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a></div><div class="tb-support"><a class="tb-support-btn" href="https://paypal.me/daron12980" target="_blank" rel="noopener" title="Susține pe PayPal"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"> <path d="M7.076 21.337H2.47a.641.641 0 0 1-.633-.74L4.944.901C5.026.382 5.474 0 5.998 0h7.46c2.57 0 4.578.543 5.69 1.81 1.01 1.15 1.304 2.42 1.012 4.287-.023.143-.047.288-.077.437-.983 5.05-4.349 6.797-8.647 6.797h-2.19c-.524 0-.968.382-1.05.9l-1.12 7.106zm14.146-14.42a3.35 3.35 0 0 0-.607-.541c-.013.076-.026.175-.041.254-.59 3.025-2.566 6.082-8.558 6.082H9.828l-1.182 7.496h3.309l.324-2.05.02-.127.372-2.358.024-.13h.312c4.028 0 7.187-1.638 8.115-6.376.39-2.01.087-3.308-.9-4.35z"/> </svg><span>PayPal</span></a><a class="tb-support-btn tb-kofi" href="https://ko-fi.com/floringhitun" target="_blank" rel="noopener" title="Susține pe Ko-fi"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"> <path d="M23.881 8.948c-.773-4.085-4.859-4.593-4.859-4.593H.723c-.604 0-.679.798-.679.798s-.082 7.324-.022 11.822c.164 2.424 2.586 2.672 2.586 2.672s8.267-.023 11.966-.049c2.438-.426 2.683-2.566 2.658-3.734 4.352.24 7.422-2.831 6.649-6.916zm-11.062 3.511c-1.246 1.453-4.011 3.976-4.011 3.976s-.121.119-.31.023c-.076-.057-.108-.09-.108-.09-.443-.441-3.368-3.049-4.034-3.954-.709-.965-1.041-2.7-.091-3.71.951-1.01 3.005-1.086 4.363.407 0 0 1.565-1.782 3.468-.963 1.904.82 1.832 2.98.723 4.311zm6.173.478c-.928.116-1.682-.652-1.682-.652V7.986h1.77c.928.116 1.682.878 1.682 1.816 0 .937-.753 1.699-1.77 1.135z"/> </svg><span>Ko-fi</span></a></div></div>
+<nav class="site-nav">
+<button class="nav-burger" id="nav-burger" aria-label="Meniu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
+<a class="nav-brand" href="/"><span class="brand-txt"><em>Florin</em>Dev</span></a>
+<div class="nav-links" id="nav-links">
+<div class="nav-item"><a class="nav-btn" href="/">Acasă</a></div>
+<div class="nav-item"><a class="nav-btn" href="/proiecte/">Proiecte</a></div>
+<div class="nav-item active"><a class="nav-btn" href="/despre/" aria-current="page">Despre</a></div>
+<div class="nav-drawer-foot"><div class="tb-social"><a class="tb-social-btn" href="https://github.com/floringhitun223" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg></a><a class="tb-social-btn" href="https://discord.com/users/snailman12" target="_blank" rel="noopener" title="Discord" aria-label="Discord"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057c.002.022.015.043.031.056a19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03z"/></svg></a><a class="tb-social-btn" href="https://www.youtube.com/@tommy-verceti223" target="_blank" rel="noopener" title="YouTube" aria-label="YouTube"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a></div><div class="tb-support"><a class="tb-support-btn" href="https://paypal.me/daron12980" target="_blank" rel="noopener" title="Susține pe PayPal"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"> <path d="M7.076 21.337H2.47a.641.641 0 0 1-.633-.74L4.944.901C5.026.382 5.474 0 5.998 0h7.46c2.57 0 4.578.543 5.69 1.81 1.01 1.15 1.304 2.42 1.012 4.287-.023.143-.047.288-.077.437-.983 5.05-4.349 6.797-8.647 6.797h-2.19c-.524 0-.968.382-1.05.9l-1.12 7.106zm14.146-14.42a3.35 3.35 0 0 0-.607-.541c-.013.076-.026.175-.041.254-.59 3.025-2.566 6.082-8.558 6.082H9.828l-1.182 7.496h3.309l.324-2.05.02-.127.372-2.358.024-.13h.312c4.028 0 7.187-1.638 8.115-6.376.39-2.01.087-3.308-.9-4.35z"/> </svg><span>PayPal</span></a><a class="tb-support-btn tb-kofi" href="https://ko-fi.com/floringhitun" target="_blank" rel="noopener" title="Susține pe Ko-fi"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"> <path d="M23.881 8.948c-.773-4.085-4.859-4.593-4.859-4.593H.723c-.604 0-.679.798-.679.798s-.082 7.324-.022 11.822c.164 2.424 2.586 2.672 2.586 2.672s8.267-.023 11.966-.049c2.438-.426 2.683-2.566 2.658-3.734 4.352.24 7.422-2.831 6.649-6.916zm-11.062 3.511c-1.246 1.453-4.011 3.976-4.011 3.976s-.121.119-.31.023c-.076-.057-.108-.09-.108-.09-.443-.441-3.368-3.049-4.034-3.954-.709-.965-1.041-2.7-.091-3.71.951-1.01 3.005-1.086 4.363.407 0 0 1.565-1.782 3.468-.963 1.904.82 1.832 2.98.723 4.311zm6.173.478c-.928.116-1.682-.652-1.682-.652V7.986h1.77c.928.116 1.682.878 1.682 1.816 0 .937-.753 1.699-1.77 1.135z"/> </svg><span>Ko-fi</span></a></div></div>
+</div>
+<div class="nav-lang" role="group" aria-label="Limba"><a class="nav-lang-btn active" href="/tehnologie/cordova/" data-lang="ro" hreflang="ro" lang="ro" aria-current="true">RO</a><a class="nav-lang-btn" href="/en/technology/cordova/" data-lang="en" hreflang="en" lang="en">EN</a></div>
+</nav>
+<div class="nav-scrim" id="nav-scrim"></div>
+<main class="page" id="main"><div class="page-inner"><div class="tech-header"><a class="tech-back" href="/despre/"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6l6 6" /></svg><span>Despre</span></a><div class="tech-breadcrumb"><span class="tech-breadcrumb-sep">/</span><span id="tech-title-crumb">Cordova</span></div></div>
+<div class="md-prose tech-prose"><h1 id="apache-cordova">Apache Cordova</h1>
+<h2 id="ce-este-cordova">Ce este Cordova?</h2>
+<p>Cordova este un <strong>framework open-source</strong> care îți permite să creezi aplicații mobile folosind <strong>HTML, CSS și JavaScript</strong>.</p>
+<p>Cordova este dezvoltat de Apache Software Foundation și este disponibil gratuit.</p>
+<p>Dacă în mod normal o aplicație mobilă necesită cunoștințe de Swift (iOS) sau Kotlin (Android), Cordova îți permite să scrii codul o singură dată, folosind tehnologii web, și să îl rulezi pe mai multe platforme mobile.</p>
+<p>Cu Cordova poți:</p>
+<ul>
+<li>construi aplicații pentru Android, iOS, Windows și alte platforme</li>
+<li>accesa funcții native ale telefonului din JavaScript</li>
+<li>reutiliza codul între platforme</li>
+<li>folosi orice bibliotecă sau framework web (React, Vue, Angular)</li>
+<li>publica aplicații în Google Play Store și App Store</li>
+</ul>
+<p>Cordova nu este un framework vizual. Este un <strong>strat de legătură</strong> între codul tău web și sistemul de operare al telefonului.</p>
+<hr>
+<h2 id="cum-functioneaza-cordova">Cum funcționează Cordova?</h2>
+<p>Cordova împachetează o aplicație web într-un <strong>WebView</strong> — un browser integrat în aplicația mobilă.</p>
+<p>Fluxul este:</p>
+<div class="code-block"><div class="cb-header"><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs">Codul tău (HTML + CSS + JS)
+        ↓
+    WebView
+        ↓
+Cordova Bridge (JavaScript → Native)
+        ↓
+    Sistem de operare (Android / iOS)</code></pre></div><p>Aplicația ta web rulează în WebView. Atunci când ai nevoie de ceva nativ — cameră, GPS, fișiere — Cordova trimite comanda prin <strong>bridge</strong> către codul nativ al platformei și returnează rezultatul înapoi în JavaScript.</p>
+<hr>
+<h2 id="instalare">Instalare</h2>
+<p>Cordova necesită <strong>Node.js</strong> instalat pe calculator.</p>
+<h3 id="instalarea-cordova">Instalarea Cordova</h3>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">bash</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs">npm install -g cordova</code></pre></div><h3 id="crearea-unui-proiect-nou">Crearea unui proiect nou</h3>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">bash</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs">cordova create numeFolder com.exemplu.app NumeAplicatie</code></pre></div><p>Exemplu:</p>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">bash</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs">cordova create myapp com.titan.myapp MyApp</code></pre></div><p>Această comandă creează un folder cu structura de bază a unui proiect Cordova.</p>
+<h3 id="adaugarea-unei-platforme">Adăugarea unei platforme</h3>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">bash</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs"><span class="hljs-built_in">cd</span> myapp
+cordova platform add android
+cordova platform add ios</code></pre></div><h3 id="rularea-aplicatiei">Rularea aplicației</h3>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">bash</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs">cordova run android
+cordova run ios</code></pre></div><hr>
+<h2 id="structura-unui-proiect-cordova">Structura unui proiect Cordova</h2>
+<p>Un proiect Cordova nou arată astfel:</p>
+<div class="code-block"><div class="cb-header"><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs">myapp/
+├── config<span class="hljs-selector-class">.xml</span>
+├── www/
+│   ├── index<span class="hljs-selector-class">.html</span>
+│   ├── css/
+│   │   └── index<span class="hljs-selector-class">.css</span>
+│   ├── js/
+│   │   └── index<span class="hljs-selector-class">.js</span>
+│   └── <span class="hljs-selector-tag">img</span>/
+├── platforms/
+├── plugins/
+└── node_modules/</code></pre></div><h3 id="www"><code>www/</code></h3>
+<p>Acesta este folderul principal. Tot codul tău web (HTML, CSS, JS) se află aici. Cordova ia conținutul acestui folder și îl rulează în WebView.</p>
+<h3 id="config-xml"><code>config.xml</code></h3>
+<p>Fișierul de configurare al aplicației. Conține:</p>
+<ul>
+<li>numele aplicației</li>
+<li>ID-ul pachetului</li>
+<li>versiunea</li>
+<li>permisiunile necesare</li>
+<li>setările pentru fiecare platformă</li>
+</ul>
+<h3 id="platforms"><code>platforms/</code></h3>
+<p>Conține codul generat pentru fiecare platformă adăugată. Nu ar trebui modificat manual.</p>
+<h3 id="plugins"><code>plugins/</code></h3>
+<p>Conține plugin-urile Cordova instalate.</p>
+<hr>
+<h2 id="config-xml"><code>config.xml</code></h2>
+<p>Fișierul <code>config.xml</code> este central în orice proiect Cordova.</p>
+<p>Un exemplu simplu:</p>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">xml</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs"><span class="hljs-meta">&lt;?xml version=<span class="hljs-string">&quot;1.0&quot;</span> encoding=<span class="hljs-string">&quot;UTF-8&quot;</span>?&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">widget</span> <span class="hljs-attr">id</span>=<span class="hljs-string">&quot;com.titan.myapp&quot;</span> <span class="hljs-attr">version</span>=<span class="hljs-string">&quot;1.0.0&quot;</span>
+    <span class="hljs-attr">xmlns</span>=<span class="hljs-string">&quot;http://www.w3.org/ns/widgets&quot;</span>
+    <span class="hljs-attr">xmlns:cdv</span>=<span class="hljs-string">&quot;http://cordova.apache.org/ns/1.0&quot;</span>&gt;</span>
+
+    <span class="hljs-tag">&lt;<span class="hljs-name">name</span>&gt;</span>MyApp<span class="hljs-tag">&lt;/<span class="hljs-name">name</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">description</span>&gt;</span>Aplicația mea Cordova<span class="hljs-tag">&lt;/<span class="hljs-name">description</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">author</span> <span class="hljs-attr">email</span>=<span class="hljs-string">&quot;eu@exemplu.com&quot;</span>&gt;</span>Numele meu<span class="hljs-tag">&lt;/<span class="hljs-name">author</span>&gt;</span>
+
+    <span class="hljs-tag">&lt;<span class="hljs-name">content</span> <span class="hljs-attr">src</span>=<span class="hljs-string">&quot;index.html&quot;</span> /&gt;</span>
+
+    <span class="hljs-tag">&lt;<span class="hljs-name">access</span> <span class="hljs-attr">origin</span>=<span class="hljs-string">&quot;*&quot;</span> /&gt;</span>
+
+    <span class="hljs-tag">&lt;<span class="hljs-name">preference</span> <span class="hljs-attr">name</span>=<span class="hljs-string">&quot;DisallowOverscroll&quot;</span> <span class="hljs-attr">value</span>=<span class="hljs-string">&quot;true&quot;</span> /&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">preference</span> <span class="hljs-attr">name</span>=<span class="hljs-string">&quot;StatusBarOverlaysWebView&quot;</span> <span class="hljs-attr">value</span>=<span class="hljs-string">&quot;false&quot;</span> /&gt;</span>
+
+<span class="hljs-tag">&lt;/<span class="hljs-name">widget</span>&gt;</span></code></pre></div><p>Câteva preferințe utile:</p>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">xml</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs"><span class="hljs-tag">&lt;<span class="hljs-name">preference</span> <span class="hljs-attr">name</span>=<span class="hljs-string">&quot;Fullscreen&quot;</span> <span class="hljs-attr">value</span>=<span class="hljs-string">&quot;true&quot;</span> /&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">preference</span> <span class="hljs-attr">name</span>=<span class="hljs-string">&quot;Orientation&quot;</span> <span class="hljs-attr">value</span>=<span class="hljs-string">&quot;portrait&quot;</span> /&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">preference</span> <span class="hljs-attr">name</span>=<span class="hljs-string">&quot;BackgroundColor&quot;</span> <span class="hljs-attr">value</span>=<span class="hljs-string">&quot;0xff000000&quot;</span> /&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">preference</span> <span class="hljs-attr">name</span>=<span class="hljs-string">&quot;loadUrlTimeoutValue&quot;</span> <span class="hljs-attr">value</span>=<span class="hljs-string">&quot;700000&quot;</span> /&gt;</span></code></pre></div><hr>
+<h2 id="plugin-uri">Plugin-uri</h2>
+<p>Plugin-urile sunt module care oferă acces la funcțiile native ale dispozitivului din JavaScript.</p>
+<h3 id="instalarea-unui-plugin">Instalarea unui plugin</h3>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">bash</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs">cordova plugin add cordova-plugin-camera</code></pre></div><h3 id="listarea-plugin-urilor-instalate">Listarea plugin-urilor instalate</h3>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">bash</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs">cordova plugin list</code></pre></div><h3 id="eliminarea-unui-plugin">Eliminarea unui plugin</h3>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">bash</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs">cordova plugin remove cordova-plugin-camera</code></pre></div><hr>
+<h2 id="plugin-uri-comune">Plugin-uri comune</h2>
+<h3 id="camera">Camera</h3>
+<p>Accesează camera foto a dispozitivului:</p>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">javascript</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs">navigator.<span class="hljs-property">camera</span>.<span class="hljs-title function_">getPicture</span>(
+    <span class="hljs-keyword">function</span> (<span class="hljs-params">imageData</span>) {
+        <span class="hljs-keyword">const</span> img = <span class="hljs-variable language_">document</span>.<span class="hljs-title function_">getElementById</span>(<span class="hljs-string">&quot;myImage&quot;</span>);
+        img.<span class="hljs-property">src</span> = <span class="hljs-string">&quot;data:image/jpeg;base64,&quot;</span> + imageData;
+    },
+    <span class="hljs-keyword">function</span> (<span class="hljs-params">message</span>) {
+        <span class="hljs-variable language_">console</span>.<span class="hljs-title function_">error</span>(<span class="hljs-string">&quot;Eroare camera:&quot;</span>, message);
+    },
+    {
+        <span class="hljs-attr">quality</span>: <span class="hljs-number">80</span>,
+        <span class="hljs-attr">destinationType</span>: <span class="hljs-title class_">Camera</span>.<span class="hljs-property">DestinationType</span>.<span class="hljs-property">DATA_URL</span>
+    }
+);</code></pre></div><h3 id="file">File</h3>
+<p>Accesează sistemul de fișiere al dispozitivului:</p>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">javascript</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs"><span class="hljs-variable language_">window</span>.<span class="hljs-title function_">requestFileSystem</span>(<span class="hljs-title class_">LocalFileSystem</span>.<span class="hljs-property">PERSISTENT</span>, <span class="hljs-number">0</span>,
+    <span class="hljs-keyword">function</span> (<span class="hljs-params">fs</span>) {
+        <span class="hljs-variable language_">console</span>.<span class="hljs-title function_">log</span>(<span class="hljs-string">&quot;Sistem de fișiere:&quot;</span>, fs.<span class="hljs-property">name</span>);
+    },
+    <span class="hljs-keyword">function</span> (<span class="hljs-params">err</span>) {
+        <span class="hljs-variable language_">console</span>.<span class="hljs-title function_">error</span>(<span class="hljs-string">&quot;Eroare:&quot;</span>, err);
+    }
+);</code></pre></div><h3 id="geolocation">Geolocation</h3>
+<p>Obține locația GPS a dispozitivului:</p>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">javascript</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs">navigator.<span class="hljs-property">geolocation</span>.<span class="hljs-title function_">getCurrentPosition</span>(
+    <span class="hljs-keyword">function</span> (<span class="hljs-params">position</span>) {
+        <span class="hljs-variable language_">console</span>.<span class="hljs-title function_">log</span>(<span class="hljs-string">&quot;Latitudine:&quot;</span>, position.<span class="hljs-property">coords</span>.<span class="hljs-property">latitude</span>);
+        <span class="hljs-variable language_">console</span>.<span class="hljs-title function_">log</span>(<span class="hljs-string">&quot;Longitudine:&quot;</span>, position.<span class="hljs-property">coords</span>.<span class="hljs-property">longitude</span>);
+    },
+    <span class="hljs-keyword">function</span> (<span class="hljs-params">error</span>) {
+        <span class="hljs-variable language_">console</span>.<span class="hljs-title function_">error</span>(<span class="hljs-string">&quot;Eroare GPS:&quot;</span>, error.<span class="hljs-property">message</span>);
+    }
+);</code></pre></div><h3 id="device">Device</h3>
+<p>Oferă informații despre dispozitiv:</p>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">javascript</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs"><span class="hljs-variable language_">console</span>.<span class="hljs-title function_">log</span>(<span class="hljs-string">&quot;Model:&quot;</span>, device.<span class="hljs-property">model</span>);
+<span class="hljs-variable language_">console</span>.<span class="hljs-title function_">log</span>(<span class="hljs-string">&quot;Platforma:&quot;</span>, device.<span class="hljs-property">platform</span>);
+<span class="hljs-variable language_">console</span>.<span class="hljs-title function_">log</span>(<span class="hljs-string">&quot;Versiune OS:&quot;</span>, device.<span class="hljs-property">version</span>);
+<span class="hljs-variable language_">console</span>.<span class="hljs-title function_">log</span>(<span class="hljs-string">&quot;UUID:&quot;</span>, device.<span class="hljs-property">uuid</span>);</code></pre></div><h3 id="vibration">Vibration</h3>
+<p>Face dispozitivul să vibreze:</p>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">javascript</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs">navigator.<span class="hljs-title function_">vibrate</span>(<span class="hljs-number">500</span>); <span class="hljs-comment">// vibrează 500ms</span></code></pre></div><h3 id="network-information">Network Information</h3>
+<p>Verifică tipul conexiunii la internet:</p>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">javascript</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs"><span class="hljs-keyword">const</span> networkState = navigator.<span class="hljs-property">connection</span>.<span class="hljs-property">type</span>;
+
+<span class="hljs-keyword">if</span> (networkState === <span class="hljs-title class_">Connection</span>.<span class="hljs-property">NONE</span>) {
+    <span class="hljs-variable language_">console</span>.<span class="hljs-title function_">log</span>(<span class="hljs-string">&quot;Fără conexiune la internet.&quot;</span>);
+} <span class="hljs-keyword">else</span> {
+    <span class="hljs-variable language_">console</span>.<span class="hljs-title function_">log</span>(<span class="hljs-string">&quot;Conectat:&quot;</span>, networkState);
+}</code></pre></div><h3 id="statusbar">StatusBar</h3>
+<p>Controlează bara de stare a telefonului:</p>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">javascript</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs"><span class="hljs-title class_">StatusBar</span>.<span class="hljs-title function_">hide</span>();
+<span class="hljs-title class_">StatusBar</span>.<span class="hljs-title function_">show</span>();
+<span class="hljs-title class_">StatusBar</span>.<span class="hljs-title function_">styleBlackTranslucent</span>();
+<span class="hljs-title class_">StatusBar</span>.<span class="hljs-title function_">backgroundColorByHexString</span>(<span class="hljs-string">&quot;#000000&quot;</span>);</code></pre></div><h3 id="inappbrowser">InAppBrowser</h3>
+<p>Deschide URL-uri într-un browser integrat:</p>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">javascript</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs"><span class="hljs-keyword">const</span> ref = cordova.<span class="hljs-property">InAppBrowser</span>.<span class="hljs-title function_">open</span>(
+    <span class="hljs-string">&quot;https://exemplu.com&quot;</span>,
+    <span class="hljs-string">&quot;_blank&quot;</span>,
+    <span class="hljs-string">&quot;location=yes&quot;</span>
+);</code></pre></div><hr>
+<h2 id="evenimentul-deviceready">Evenimentul <code>deviceready</code></h2>
+<p>Acesta este cel mai important eveniment în Cordova.</p>
+<p>Plugin-urile Cordova nu sunt disponibile imediat după încărcarea paginii. Trebuie să aștepți evenimentul <code>deviceready</code> înainte de a apela orice funcție nativă.</p>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">javascript</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs"><span class="hljs-variable language_">document</span>.<span class="hljs-title function_">addEventListener</span>(<span class="hljs-string">&quot;deviceready&quot;</span>, <span class="hljs-keyword">function</span> (<span class="hljs-params"></span>) {
+    <span class="hljs-variable language_">console</span>.<span class="hljs-title function_">log</span>(<span class="hljs-string">&quot;Cordova este gata!&quot;</span>);
+    <span class="hljs-comment">// Aici poți apela plugin-uri Cordova</span>
+}, <span class="hljs-literal">false</span>);</code></pre></div><p>Dacă apelezi un plugin înainte de <code>deviceready</code>, vei primi erori.</p>
+<hr>
+<h2 id="evenimente-cordova">Evenimente Cordova</h2>
+<p>Pe lângă <code>deviceready</code>, Cordova oferă și alte evenimente utile.</p>
+<h3 id="pause"><code>pause</code></h3>
+<p>Se declanșează când aplicația trece în fundal:</p>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">javascript</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs"><span class="hljs-variable language_">document</span>.<span class="hljs-title function_">addEventListener</span>(<span class="hljs-string">&quot;pause&quot;</span>, <span class="hljs-keyword">function</span> (<span class="hljs-params"></span>) {
+    <span class="hljs-variable language_">console</span>.<span class="hljs-title function_">log</span>(<span class="hljs-string">&quot;Aplicația a fost minimizată.&quot;</span>);
+}, <span class="hljs-literal">false</span>);</code></pre></div><h3 id="resume"><code>resume</code></h3>
+<p>Se declanșează când aplicația revine în prim-plan:</p>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">javascript</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs"><span class="hljs-variable language_">document</span>.<span class="hljs-title function_">addEventListener</span>(<span class="hljs-string">&quot;resume&quot;</span>, <span class="hljs-keyword">function</span> (<span class="hljs-params"></span>) {
+    <span class="hljs-variable language_">console</span>.<span class="hljs-title function_">log</span>(<span class="hljs-string">&quot;Aplicația a revenit.&quot;</span>);
+}, <span class="hljs-literal">false</span>);</code></pre></div><h3 id="backbutton"><code>backbutton</code></h3>
+<p>Se declanșează la apăsarea butonului Back pe Android:</p>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">javascript</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs"><span class="hljs-variable language_">document</span>.<span class="hljs-title function_">addEventListener</span>(<span class="hljs-string">&quot;backbutton&quot;</span>, <span class="hljs-keyword">function</span> (<span class="hljs-params">e</span>) {
+    e.<span class="hljs-title function_">preventDefault</span>();
+    <span class="hljs-variable language_">console</span>.<span class="hljs-title function_">log</span>(<span class="hljs-string">&quot;Butonul Back a fost apăsat.&quot;</span>);
+}, <span class="hljs-literal">false</span>);</code></pre></div><h3 id="online-si-offline"><code>online</code> și <code>offline</code></h3>
+<p>Se declanșează la schimbarea stării conexiunii:</p>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">javascript</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs"><span class="hljs-variable language_">document</span>.<span class="hljs-title function_">addEventListener</span>(<span class="hljs-string">&quot;online&quot;</span>, <span class="hljs-keyword">function</span> (<span class="hljs-params"></span>) {
+    <span class="hljs-variable language_">console</span>.<span class="hljs-title function_">log</span>(<span class="hljs-string">&quot;Conexiune restabilită.&quot;</span>);
+}, <span class="hljs-literal">false</span>);
+
+<span class="hljs-variable language_">document</span>.<span class="hljs-title function_">addEventListener</span>(<span class="hljs-string">&quot;offline&quot;</span>, <span class="hljs-keyword">function</span> (<span class="hljs-params"></span>) {
+    <span class="hljs-variable language_">console</span>.<span class="hljs-title function_">log</span>(<span class="hljs-string">&quot;Conexiune pierdută.&quot;</span>);
+}, <span class="hljs-literal">false</span>);</code></pre></div><hr>
+<h2 id="permisiuni">Permisiuni</h2>
+<p>Unele funcții native necesită permisiuni explicite din partea utilizatorului.</p>
+<p>Permisiunile sunt declarate în <code>config.xml</code>:</p>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">xml</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs"><span class="hljs-tag">&lt;<span class="hljs-name">uses-permission</span> <span class="hljs-attr">android:name</span>=<span class="hljs-string">&quot;android.permission.CAMERA&quot;</span> /&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">uses-permission</span> <span class="hljs-attr">android:name</span>=<span class="hljs-string">&quot;android.permission.READ_EXTERNAL_STORAGE&quot;</span> /&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">uses-permission</span> <span class="hljs-attr">android:name</span>=<span class="hljs-string">&quot;android.permission.WRITE_EXTERNAL_STORAGE&quot;</span> /&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">uses-permission</span> <span class="hljs-attr">android:name</span>=<span class="hljs-string">&quot;android.permission.ACCESS_FINE_LOCATION&quot;</span> /&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">uses-permission</span> <span class="hljs-attr">android:name</span>=<span class="hljs-string">&quot;android.permission.INTERNET&quot;</span> /&gt;</span></code></pre></div><p>Pe Android 6.0 și versiuni superioare, unele permisiuni trebuie solicitate și la runtime, folosind plugin-ul <code>cordova-plugin-android-permissions</code>:</p>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">javascript</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs"><span class="hljs-keyword">const</span> permissions = cordova.<span class="hljs-property">plugins</span>.<span class="hljs-property">permissions</span>;
+
+permissions.<span class="hljs-title function_">requestPermission</span>(
+    permissions.<span class="hljs-property">CAMERA</span>,
+    <span class="hljs-keyword">function</span> (<span class="hljs-params">status</span>) {
+        <span class="hljs-keyword">if</span> (status.<span class="hljs-property">hasPermission</span>) {
+            <span class="hljs-variable language_">console</span>.<span class="hljs-title function_">log</span>(<span class="hljs-string">&quot;Permisiune acordată.&quot;</span>);
+        }
+    },
+    <span class="hljs-keyword">function</span> (<span class="hljs-params"></span>) {
+        <span class="hljs-variable language_">console</span>.<span class="hljs-title function_">error</span>(<span class="hljs-string">&quot;Permisiune refuzată.&quot;</span>);
+    }
+);</code></pre></div><hr>
+<h2 id="fisiere-si-stocare">Fișiere și stocare</h2>
+<p>Cordova oferă acces la sistemul de fișiere prin <code>cordova-plugin-file</code>.</p>
+<h3 id="cai-importante">Căi importante</h3>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">javascript</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs">cordova.<span class="hljs-property">file</span>.<span class="hljs-property">dataDirectory</span>        <span class="hljs-comment">// stocare internă persistentă</span>
+cordova.<span class="hljs-property">file</span>.<span class="hljs-property">cacheDirectory</span>       <span class="hljs-comment">// stocare temporară (poate fi ștearsă de OS)</span>
+cordova.<span class="hljs-property">file</span>.<span class="hljs-property">externalDataDirectory</span> <span class="hljs-comment">// stocare externă (SD card)</span>
+cordova.<span class="hljs-property">file</span>.<span class="hljs-property">applicationDirectory</span> <span class="hljs-comment">// folderul aplicației (read-only)</span></code></pre></div><h3 id="scrierea-unui-fisier">Scrierea unui fișier</h3>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">javascript</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs"><span class="hljs-variable language_">window</span>.<span class="hljs-title function_">resolveLocalFileSystemURL</span>(cordova.<span class="hljs-property">file</span>.<span class="hljs-property">dataDirectory</span>,
+    <span class="hljs-keyword">function</span> (<span class="hljs-params">dir</span>) {
+        dir.<span class="hljs-title function_">getFile</span>(<span class="hljs-string">&quot;date.txt&quot;</span>, { <span class="hljs-attr">create</span>: <span class="hljs-literal">true</span> },
+            <span class="hljs-keyword">function</span> (<span class="hljs-params">fileEntry</span>) {
+                fileEntry.<span class="hljs-title function_">createWriter</span>(<span class="hljs-keyword">function</span> (<span class="hljs-params">writer</span>) {
+                    writer.<span class="hljs-title function_">write</span>(<span class="hljs-string">&quot;Salut, fișier!&quot;</span>);
+                });
+            }
+        );
+    }
+);</code></pre></div><h3 id="citirea-unui-fisier">Citirea unui fișier</h3>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">javascript</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs"><span class="hljs-variable language_">window</span>.<span class="hljs-title function_">resolveLocalFileSystemURL</span>(
+    cordova.<span class="hljs-property">file</span>.<span class="hljs-property">dataDirectory</span> + <span class="hljs-string">&quot;date.txt&quot;</span>,
+    <span class="hljs-keyword">function</span> (<span class="hljs-params">fileEntry</span>) {
+        fileEntry.<span class="hljs-title function_">file</span>(<span class="hljs-keyword">function</span> (<span class="hljs-params">file</span>) {
+            <span class="hljs-keyword">const</span> reader = <span class="hljs-keyword">new</span> <span class="hljs-title class_">FileReader</span>();
+            reader.<span class="hljs-property">onloadend</span> = <span class="hljs-keyword">function</span> (<span class="hljs-params"></span>) {
+                <span class="hljs-variable language_">console</span>.<span class="hljs-title function_">log</span>(<span class="hljs-string">&quot;Conținut:&quot;</span>, <span class="hljs-variable language_">this</span>.<span class="hljs-property">result</span>);
+            };
+            reader.<span class="hljs-title function_">readAsText</span>(file);
+        });
+    }
+);</code></pre></div><hr>
+<h2 id="build-si-export">Build și export</h2>
+<h3 id="build-pentru-android">Build pentru Android</h3>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">bash</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs">cordova build android</code></pre></div><p>Fișierul APK generat se află în:</p>
+<div class="code-block"><div class="cb-header"><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs">platforms<span class="hljs-regexp">/android/</span>app<span class="hljs-regexp">/build/</span>outputs<span class="hljs-regexp">/apk/</span>debug<span class="hljs-operator">/</span>app<span class="hljs-operator">-</span>debug.apk</code></pre></div><h3 id="build-release-pentru-android">Build release pentru Android</h3>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">bash</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs">cordova build android --release</code></pre></div><p>Fișierul release trebuie semnat cu un keystore înainte de a fi publicat în Google Play Store.</p>
+<h3 id="build-pentru-ios">Build pentru iOS</h3>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">bash</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs">cordova build ios</code></pre></div><p>Necesită un Mac cu Xcode instalat.</p>
+<hr>
+<h2 id="diferente-fata-de-o-pagina-web-obisnuita">Diferențe față de o pagină web obișnuită</h2>
+<p>Există câteva lucruri de ținut cont atunci când dezvolți pentru Cordova față de o pagină web normală.</p>
+<h3 id="nu-exista-http-pentru-fisiere-locale">Nu există <code>http://</code> pentru fișiere locale</h3>
+<p>Fișierele din <code>www/</code> sunt accesate prin protocolul <code>file://</code>. Unele cereri AJAX pot fi blocate dacă nu sunt configurate corect.</p>
+<h3 id="window-location-se-comporta-diferit"><code>window.location</code> se comportă diferit</h3>
+<p>Navigarea între pagini HTML în Cordova se face diferit față de un browser obișnuit.</p>
+<h3 id="webview-are-limitari">WebView are limitări</h3>
+<p>Nu toate funcțiile CSS sau JavaScript disponibile în Chrome sunt disponibile și în WebView-ul Android, în special pe versiuni mai vechi de Android.</p>
+<h3 id="consola">Consola</h3>
+<p><code>console.log</code> funcționează și poate fi văzut prin Chrome DevTools conectând telefonul la calculator și accesând:</p>
+<div class="code-block"><div class="cb-header"><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs">chrome://inspect</code></pre></div><hr>
+<h2 id="un-exemplu-complet">Un exemplu complet</h2>
+<p><code>index.html</code>:</p>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">html</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs"><span class="hljs-meta">&lt;!DOCTYPE <span class="hljs-keyword">html</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">html</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">head</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">meta</span> <span class="hljs-attr">charset</span>=<span class="hljs-string">&quot;UTF-8&quot;</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">meta</span> <span class="hljs-attr">name</span>=<span class="hljs-string">&quot;viewport&quot;</span> <span class="hljs-attr">content</span>=<span class="hljs-string">&quot;width=device-width, initial-scale=1.0&quot;</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">title</span>&gt;</span>MyApp<span class="hljs-tag">&lt;/<span class="hljs-name">title</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">link</span> <span class="hljs-attr">rel</span>=<span class="hljs-string">&quot;stylesheet&quot;</span> <span class="hljs-attr">href</span>=<span class="hljs-string">&quot;css/index.css&quot;</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">head</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">body</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">h1</span> <span class="hljs-attr">id</span>=<span class="hljs-string">&quot;titlu&quot;</span>&gt;</span>Salut!<span class="hljs-tag">&lt;/<span class="hljs-name">h1</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">p</span> <span class="hljs-attr">id</span>=<span class="hljs-string">&quot;info&quot;</span>&gt;</span>Apasă butonul pentru informații despre dispozitiv.<span class="hljs-tag">&lt;/<span class="hljs-name">p</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">button</span> <span class="hljs-attr">id</span>=<span class="hljs-string">&quot;btn&quot;</span>&gt;</span>Detectează dispozitivul<span class="hljs-tag">&lt;/<span class="hljs-name">button</span>&gt;</span>
+
+    <span class="hljs-tag">&lt;<span class="hljs-name">script</span> <span class="hljs-attr">src</span>=<span class="hljs-string">&quot;cordova.js&quot;</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">script</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">script</span> <span class="hljs-attr">src</span>=<span class="hljs-string">&quot;js/index.js&quot;</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">script</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">body</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">html</span>&gt;</span></code></pre></div><p><code>js/index.js</code>:</p>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">javascript</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs"><span class="hljs-variable language_">document</span>.<span class="hljs-title function_">addEventListener</span>(<span class="hljs-string">&quot;deviceready&quot;</span>, <span class="hljs-keyword">function</span> (<span class="hljs-params"></span>) {
+
+    <span class="hljs-keyword">const</span> btn = <span class="hljs-variable language_">document</span>.<span class="hljs-title function_">getElementById</span>(<span class="hljs-string">&quot;btn&quot;</span>);
+    <span class="hljs-keyword">const</span> info = <span class="hljs-variable language_">document</span>.<span class="hljs-title function_">getElementById</span>(<span class="hljs-string">&quot;info&quot;</span>);
+
+    btn.<span class="hljs-title function_">addEventListener</span>(<span class="hljs-string">&quot;click&quot;</span>, <span class="hljs-keyword">function</span> (<span class="hljs-params"></span>) {
+        info.<span class="hljs-property">textContent</span> =
+            <span class="hljs-string">&quot;Model: &quot;</span> + device.<span class="hljs-property">model</span> + <span class="hljs-string">&quot;\n&quot;</span> +
+            <span class="hljs-string">&quot;Platformă: &quot;</span> + device.<span class="hljs-property">platform</span> + <span class="hljs-string">&quot;\n&quot;</span> +
+            <span class="hljs-string">&quot;Versiune: &quot;</span> + device.<span class="hljs-property">version</span>;
+    });
+
+    <span class="hljs-variable language_">document</span>.<span class="hljs-title function_">addEventListener</span>(<span class="hljs-string">&quot;pause&quot;</span>, <span class="hljs-keyword">function</span> (<span class="hljs-params"></span>) {
+        <span class="hljs-variable language_">console</span>.<span class="hljs-title function_">log</span>(<span class="hljs-string">&quot;Aplicația a fost minimizată.&quot;</span>);
+    });
+
+    <span class="hljs-variable language_">document</span>.<span class="hljs-title function_">addEventListener</span>(<span class="hljs-string">&quot;resume&quot;</span>, <span class="hljs-keyword">function</span> (<span class="hljs-params"></span>) {
+        <span class="hljs-variable language_">console</span>.<span class="hljs-title function_">log</span>(<span class="hljs-string">&quot;Aplicația a revenit în prim-plan.&quot;</span>);
+    });
+
+}, <span class="hljs-literal">false</span>);</code></pre></div><p>În acest exemplu, Cordova:</p>
+<ul>
+<li>așteaptă evenimentul <code>deviceready</code> înainte de orice acțiune</li>
+<li>accesează informații native despre dispozitiv prin plugin-ul <code>device</code></li>
+<li>ascultă evenimentele de ciclu de viață ale aplicației</li>
+</ul>
+<hr>
+<h2 id="concluzie">Concluzie</h2>
+<p>Cordova este un framework care permite crearea de <strong>aplicații mobile native folosind tehnologii web</strong>.</p>
+<p>Cu Cordova poți controla:</p>
+<ul>
+<li>accesul la funcții native (cameră, GPS, fișiere, senzori)</li>
+<li>ciclul de viață al aplicației (pornire, pauză, revenire)</li>
+<li>permisiunile solicitate utilizatorului</li>
+<li>stocarea locală a datelor</li>
+<li>comportamentul butonului Back pe Android</li>
+<li>exportul aplicației pentru Android și iOS</li>
+</ul>
+<p>Pentru a învăța Cordova, este important să înțelegi mai întâi structura proiectului, evenimentul <code>deviceready</code> și sistemul de plugin-uri. Apoi poți avansa către gestionarea fișierelor, permisiuni, build și publicare.</p>
+<p>HTML, CSS și JavaScript construiesc interfața, iar Cordova face legătura dintre aceasta și <strong>funcțiile native ale telefonului</strong>.</p>
+</div></div></main>
+<footer class="site-footer">
+<div class="site-footer-inner">
+<div><div class="footer-brand"><a class="footer-logo" href="/"><span class="brand-txt"><em>Florin</em>Dev</span></a></div><div class="footer-tag">Proiecte independente de software, modding și localizare.</div></div>
+<div class="footer-links"><a href="/">Acasă</a><a href="/proiecte/">Proiecte</a><a href="/despre/">Despre</a><a href="/confidentialitate/">Confidențialitate</a><a href="/termeni/">Termeni</a><button type="button" class="footer-privacy-btn" data-privacy>Setări cookie-uri</button></div>
+<div class="footer-social"><a class="footer-social-btn" href="https://github.com/floringhitun223" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg></a><a class="footer-social-btn" href="https://discord.com/users/snailman12" target="_blank" rel="noopener" title="Discord" aria-label="Discord"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057c.002.022.015.043.031.056a19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03z"/></svg></a><a class="footer-social-btn" href="https://www.youtube.com/@tommy-verceti223" target="_blank" rel="noopener" title="YouTube" aria-label="YouTube"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a></div>
+<div class="footer-extra"><div class="fx-row"><span class="fx-item"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10" /> <path d="M3 7l9 6l9 -6" /></svg><a href="mailto:florinnghitun@gmail.com">florinnghitun@gmail.com</a></span></div></div>
+<div class="footer-copy">&copy; 2026 FlorinDev. Toate drepturile rezervate.</div>
+</div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

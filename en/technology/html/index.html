@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-cards="bordered" data-buttons="solid" data-nav="blur" data-hero="split">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https:; media-src 'self' blob: https:; connect-src 'self' https://vast-chimp-3549.florinnghitun.deno.net https://api.github.com https://raw.githubusercontent.com https://github.com https://objects.githubusercontent.com https://release-assets.githubusercontent.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; manifest-src 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HTML · FlorinDev</title>
+<meta name="description" content="HTML: HyperText Markup Language Ce este HTML? HTML este prescurtarea de la HyperText Markup Language , adică Limbaj de Marcare a Hipertextului . HTML este limbajul folosit pentru…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://florindev.ro/en/technology/html/">
+<link rel="alternate" hreflang="ro" href="https://florindev.ro/tehnologie/html/">
+<link rel="alternate" hreflang="en" href="https://florindev.ro/en/technology/html/">
+<link rel="alternate" hreflang="x-default" href="https://florindev.ro/tehnologie/html/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="FlorinDev">
+<meta property="og:title" content="HTML · FlorinDev"><meta property="og:description" content="HTML: HyperText Markup Language Ce este HTML? HTML este prescurtarea de la HyperText Markup Language , adică Limbaj de Marcare a Hipertextului . HTML este limbajul folosit pentru…"><meta property="og:url" content="https://florindev.ro/en/technology/html/">
+<meta property="og:image" content="https://florindev.ro/og-image.jpg"><meta name="twitter:image" content="https://florindev.ro/og-image.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#15140f">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="manifest" href="/site.webmanifest">
+<link rel="stylesheet" href="/vendor/fonts/schibsted.css"><link rel="stylesheet" href="/vendor/fonts/fonts.css">
+<link rel="stylesheet" href="/assets/site.css?v=397bcc1c4d"><link rel="stylesheet" href="/assets/theme.css?v=fclz53"><link rel="stylesheet" href="/vendor/hljs/github-dark.min.css">
+<script type="application/json" id="fd-cfg">{"lang":"en","deno":"https://vast-chimp-3549.florinnghitun.deno.net","ga":"G-X72TVMETLR","gate":5,"support":{"paypal":"https://paypal.me/daron12980","kofi":"https://ko-fi.com/floringhitun"},"counts":true,"legal":{"privacy":{"v":"1.02","at":1791107514,"url":"/en/privacy/","note":""},"terms":{"v":"1.02","at":1791107528,"url":"/en/terms/","note":""}},"privacyUrl":"/en/privacy/","backTop":true,"langs":["ro","en"],"primary":"ro","auto":true,"homes":{"ro":"/","en":"/en/"},"page":"tech","id":"html","alt":{"ro":"/tehnologie/html/","en":"/en/technology/html/"}}</script>
+<script src="/assets/site.js?v=397bcc1c4d" defer></script>
+</head>
+<body class="" data-page="tech">
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="titlebar"><div class="tb-title">FlorinDev - florindev.ro</div><div class="tb-social" id="tb-social"><a class="tb-social-btn" href="https://github.com/floringhitun223" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg></a><a class="tb-social-btn" href="https://discord.com/users/snailman12" target="_blank" rel="noopener" title="Discord" aria-label="Discord"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057c.002.022.015.043.031.056a19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03z"/></svg></a><a class="tb-social-btn" href="https://www.youtube.com/@tommy-verceti223" target="_blank" rel="noopener" title="YouTube" aria-label="YouTube"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a></div><div class="tb-support"><a class="tb-support-btn" href="https://paypal.me/daron12980" target="_blank" rel="noopener" title="Support on PayPal"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"> <path d="M7.076 21.337H2.47a.641.641 0 0 1-.633-.74L4.944.901C5.026.382 5.474 0 5.998 0h7.46c2.57 0 4.578.543 5.69 1.81 1.01 1.15 1.304 2.42 1.012 4.287-.023.143-.047.288-.077.437-.983 5.05-4.349 6.797-8.647 6.797h-2.19c-.524 0-.968.382-1.05.9l-1.12 7.106zm14.146-14.42a3.35 3.35 0 0 0-.607-.541c-.013.076-.026.175-.041.254-.59 3.025-2.566 6.082-8.558 6.082H9.828l-1.182 7.496h3.309l.324-2.05.02-.127.372-2.358.024-.13h.312c4.028 0 7.187-1.638 8.115-6.376.39-2.01.087-3.308-.9-4.35z"/> </svg><span>PayPal</span></a><a class="tb-support-btn tb-kofi" href="https://ko-fi.com/floringhitun" target="_blank" rel="noopener" title="Support on Ko-fi"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"> <path d="M23.881 8.948c-.773-4.085-4.859-4.593-4.859-4.593H.723c-.604 0-.679.798-.679.798s-.082 7.324-.022 11.822c.164 2.424 2.586 2.672 2.586 2.672s8.267-.023 11.966-.049c2.438-.426 2.683-2.566 2.658-3.734 4.352.24 7.422-2.831 6.649-6.916zm-11.062 3.511c-1.246 1.453-4.011 3.976-4.011 3.976s-.121.119-.31.023c-.076-.057-.108-.09-.108-.09-.443-.441-3.368-3.049-4.034-3.954-.709-.965-1.041-2.7-.091-3.71.951-1.01 3.005-1.086 4.363.407 0 0 1.565-1.782 3.468-.963 1.904.82 1.832 2.98.723 4.311zm6.173.478c-.928.116-1.682-.652-1.682-.652V7.986h1.77c.928.116 1.682.878 1.682 1.816 0 .937-.753 1.699-1.77 1.135z"/> </svg><span>Ko-fi</span></a></div></div>
+<nav class="site-nav">
+<button class="nav-burger" id="nav-burger" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
+<a class="nav-brand" href="/en/"><span class="brand-txt"><em>Florin</em>Dev</span></a>
+<div class="nav-links" id="nav-links">
+<div class="nav-item"><a class="nav-btn" href="/en/">Home</a></div>
+<div class="nav-item"><a class="nav-btn" href="/en/projects/">Projects</a></div>
+<div class="nav-item active"><a class="nav-btn" href="/en/about/" aria-current="page">About</a></div>
+<div class="nav-drawer-foot"><div class="tb-social"><a class="tb-social-btn" href="https://github.com/floringhitun223" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg></a><a class="tb-social-btn" href="https://discord.com/users/snailman12" target="_blank" rel="noopener" title="Discord" aria-label="Discord"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057c.002.022.015.043.031.056a19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03z"/></svg></a><a class="tb-social-btn" href="https://www.youtube.com/@tommy-verceti223" target="_blank" rel="noopener" title="YouTube" aria-label="YouTube"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a></div><div class="tb-support"><a class="tb-support-btn" href="https://paypal.me/daron12980" target="_blank" rel="noopener" title="Support on PayPal"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"> <path d="M7.076 21.337H2.47a.641.641 0 0 1-.633-.74L4.944.901C5.026.382 5.474 0 5.998 0h7.46c2.57 0 4.578.543 5.69 1.81 1.01 1.15 1.304 2.42 1.012 4.287-.023.143-.047.288-.077.437-.983 5.05-4.349 6.797-8.647 6.797h-2.19c-.524 0-.968.382-1.05.9l-1.12 7.106zm14.146-14.42a3.35 3.35 0 0 0-.607-.541c-.013.076-.026.175-.041.254-.59 3.025-2.566 6.082-8.558 6.082H9.828l-1.182 7.496h3.309l.324-2.05.02-.127.372-2.358.024-.13h.312c4.028 0 7.187-1.638 8.115-6.376.39-2.01.087-3.308-.9-4.35z"/> </svg><span>PayPal</span></a><a class="tb-support-btn tb-kofi" href="https://ko-fi.com/floringhitun" target="_blank" rel="noopener" title="Support on Ko-fi"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"> <path d="M23.881 8.948c-.773-4.085-4.859-4.593-4.859-4.593H.723c-.604 0-.679.798-.679.798s-.082 7.324-.022 11.822c.164 2.424 2.586 2.672 2.586 2.672s8.267-.023 11.966-.049c2.438-.426 2.683-2.566 2.658-3.734 4.352.24 7.422-2.831 6.649-6.916zm-11.062 3.511c-1.246 1.453-4.011 3.976-4.011 3.976s-.121.119-.31.023c-.076-.057-.108-.09-.108-.09-.443-.441-3.368-3.049-4.034-3.954-.709-.965-1.041-2.7-.091-3.71.951-1.01 3.005-1.086 4.363.407 0 0 1.565-1.782 3.468-.963 1.904.82 1.832 2.98.723 4.311zm6.173.478c-.928.116-1.682-.652-1.682-.652V7.986h1.77c.928.116 1.682.878 1.682 1.816 0 .937-.753 1.699-1.77 1.135z"/> </svg><span>Ko-fi</span></a></div></div>
+</div>
+<div class="nav-lang" role="group" aria-label="Language"><a class="nav-lang-btn" href="/tehnologie/html/" data-lang="ro" hreflang="ro" lang="ro">RO</a><a class="nav-lang-btn active" href="/en/technology/html/" data-lang="en" hreflang="en" lang="en" aria-current="true">EN</a></div>
+</nav>
+<div class="nav-scrim" id="nav-scrim"></div>
+<main class="page" id="main"><div class="page-inner"><div class="tech-header"><a class="tech-back" href="/en/about/"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6l6 6" /></svg><span>About</span></a><div class="tech-breadcrumb"><span class="tech-breadcrumb-sep">/</span><span id="tech-title-crumb">HTML</span></div></div>
+<div class="md-prose tech-prose"><h1 id="html-hypertext-markup-language">HTML: HyperText Markup Language</h1>
+<h2 id="ce-este-html">Ce este HTML?</h2>
+<p>HTML este prescurtarea de la <strong>HyperText Markup Language</strong>, adică <strong>Limbaj de Marcare a Hipertextului</strong>.</p>
+<p>HTML este limbajul folosit pentru a crea și organiza structura unei pagini web. Cu ajutorul HTML-ului, browserul înțelege ce tip de conținut există pe o pagină și cum este acesta structurat.</p>
+<p>HTML poate defini elemente precum:</p>
+<ul>
+<li>titluri</li>
+<li>paragrafe</li>
+<li>imagini</li>
+<li>linkuri</li>
+<li>butoane</li>
+<li>liste</li>
+<li>formulare</li>
+<li>tabele</li>
+<li>secțiuni</li>
+<li>articole</li>
+<li>meniuri de navigare</li>
+</ul>
+<p>HTML nu este un limbaj de programare. Este un <strong>limbaj de marcare</strong>, deoarece folosește elemente și etichete pentru a descrie structura unui document.</p>
+<hr>
+<h2 id="cum-functioneaza-html">Cum funcționează HTML?</h2>
+<p>Un document HTML este format din <strong>elemente HTML</strong>. Acestea sunt scrise folosind <strong>tag-uri</strong>, numite și etichete HTML.</p>
+<p>Un exemplu simplu:</p>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">html</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs"><span class="hljs-tag">&lt;<span class="hljs-name">h1</span>&gt;</span>Salut!<span class="hljs-tag">&lt;/<span class="hljs-name">h1</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">p</span>&gt;</span>Acesta este primul meu paragraf.<span class="hljs-tag">&lt;/<span class="hljs-name">p</span>&gt;</span></code></pre></div><p>În acest exemplu:</p>
+<ul>
+<li><code>&lt;h1&gt;</code> definește un titlu principal.</li>
+<li><code>&lt;p&gt;</code> definește un paragraf.</li>
+<li><code>Salut!</code> este conținutul titlului.</li>
+<li><code>Acesta este primul meu paragraf.</code> este conținutul paragrafului.</li>
+</ul>
+<p>Browserul interpretează codul HTML și afișează rezultatul pe ecran.</p>
+<hr>
+<h2 id="structura-unui-document-html">Structura unui document HTML</h2>
+<p>Un document HTML de bază poate arăta astfel:</p>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">html</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs"><span class="hljs-meta">&lt;!DOCTYPE <span class="hljs-keyword">html</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">html</span> <span class="hljs-attr">lang</span>=<span class="hljs-string">&quot;ro&quot;</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">head</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">meta</span> <span class="hljs-attr">charset</span>=<span class="hljs-string">&quot;UTF-8&quot;</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">title</span>&gt;</span>Prima mea pagină<span class="hljs-tag">&lt;/<span class="hljs-name">title</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">head</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">body</span>&gt;</span>
+
+    <span class="hljs-tag">&lt;<span class="hljs-name">h1</span>&gt;</span>Bine ai venit!<span class="hljs-tag">&lt;/<span class="hljs-name">h1</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">p</span>&gt;</span>Aceasta este prima mea pagină web.<span class="hljs-tag">&lt;/<span class="hljs-name">p</span>&gt;</span>
+
+<span class="hljs-tag">&lt;/<span class="hljs-name">body</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">html</span>&gt;</span></code></pre></div><h3 id="doctype-html"><code>&lt;!DOCTYPE html&gt;</code></h3>
+<p>Această declarație îi spune browserului că documentul folosește standardul HTML modern.</p>
+<h3 id="html"><code>&lt;html&gt;</code></h3>
+<p>Este elementul principal al documentului și conține toate celelalte elemente HTML.</p>
+<p>Atributul <code>lang=&quot;ro&quot;</code> indică faptul că limba principală a documentului este româna.</p>
+<h3 id="head"><code>&lt;head&gt;</code></h3>
+<p>Conține informații despre document care nu sunt afișate direct ca parte a conținutului paginii.</p>
+<p>În interiorul lui pot exista elemente precum:</p>
+<ul>
+<li><code>&lt;meta&gt;</code> pentru informații despre document</li>
+<li><code>&lt;title&gt;</code> pentru titlul paginii</li>
+<li><code>&lt;link&gt;</code> pentru resurse externe</li>
+<li>alte informații tehnice despre document</li>
+</ul>
+<h3 id="body"><code>&lt;body&gt;</code></h3>
+<p>Conține conținutul principal vizibil al paginii, cum ar fi:</p>
+<ul>
+<li>titluri</li>
+<li>texte</li>
+<li>imagini</li>
+<li>linkuri</li>
+<li>formulare</li>
+<li>liste</li>
+<li>tabele</li>
+</ul>
+<hr>
+<h2 id="tag-uri-html">Tag-uri HTML</h2>
+<p>Tag-urile sunt elementele de bază ale HTML-ului.</p>
+<p>Un exemplu:</p>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">html</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs"><span class="hljs-tag">&lt;<span class="hljs-name">p</span>&gt;</span>Salut!<span class="hljs-tag">&lt;/<span class="hljs-name">p</span>&gt;</span></code></pre></div><p>Aici avem:</p>
+<ul>
+<li><code>&lt;p&gt;</code>: tag-ul de deschidere</li>
+<li><code>Salut!</code>: conținutul</li>
+<li><code>&lt;/p&gt;</code>: tag-ul de închidere</li>
+</ul>
+<p>Unele elemente HTML nu au nevoie de un tag de închidere.</p>
+<p>De exemplu:</p>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">html</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs"><span class="hljs-tag">&lt;<span class="hljs-name">img</span> <span class="hljs-attr">src</span>=<span class="hljs-string">&quot;poza.jpg&quot;</span> <span class="hljs-attr">alt</span>=<span class="hljs-string">&quot;O fotografie&quot;</span>&gt;</span></code></pre></div><p>Elementul <code>&lt;img&gt;</code> reprezintă o imagine.</p>
+<hr>
+<h2 id="elemente-html">Elemente HTML</h2>
+<p>Un <strong>element HTML</strong> este, de obicei, format dintr-un tag de deschidere, conținut și un tag de închidere.</p>
+<p>Exemplu:</p>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">html</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs"><span class="hljs-tag">&lt;<span class="hljs-name">h1</span>&gt;</span>Un titlu<span class="hljs-tag">&lt;/<span class="hljs-name">h1</span>&gt;</span></code></pre></div><p>Întregul cod de mai sus reprezintă un element HTML.</p>
+<p>Elementele pot fi și imbricate unul în altul.</p>
+<p>Exemplu:</p>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">html</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs"><span class="hljs-tag">&lt;<span class="hljs-name">p</span>&gt;</span>Acesta este un <span class="hljs-tag">&lt;<span class="hljs-name">strong</span>&gt;</span>text important<span class="hljs-tag">&lt;/<span class="hljs-name">strong</span>&gt;</span>.<span class="hljs-tag">&lt;/<span class="hljs-name">p</span>&gt;</span></code></pre></div><p>În acest caz, elementul <code>&lt;strong&gt;</code> se află în interiorul elementului <code>&lt;p&gt;</code>.</p>
+<p>Structura poate fi imaginată astfel:</p>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">text</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs">&lt;p&gt;
+    Acesta este un
+    &lt;strong&gt;
+        text important
+    &lt;/strong&gt;
+    .
+&lt;/p&gt;</code></pre></div><p>Elementele HTML trebuie, în general, să fie închise în ordinea corectă.</p>
+<p>Corect:</p>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">html</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs"><span class="hljs-tag">&lt;<span class="hljs-name">p</span>&gt;</span><span class="hljs-tag">&lt;<span class="hljs-name">strong</span>&gt;</span>Text important<span class="hljs-tag">&lt;/<span class="hljs-name">strong</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">p</span>&gt;</span></code></pre></div><p>Incorect:</p>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">html</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs"><span class="hljs-tag">&lt;<span class="hljs-name">p</span>&gt;</span><span class="hljs-tag">&lt;<span class="hljs-name">strong</span>&gt;</span>Text important<span class="hljs-tag">&lt;/<span class="hljs-name">p</span>&gt;</span><span class="hljs-tag">&lt;/<span class="hljs-name">strong</span>&gt;</span></code></pre></div><hr>
+<h2 id="atribute-html">Atribute HTML</h2>
+<p>Elementele HTML pot avea <strong>atribute</strong>. Atributele oferă informații suplimentare despre un element sau îi definesc anumite proprietăți.</p>
+<p>Exemplu:</p>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">html</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs"><span class="hljs-tag">&lt;<span class="hljs-name">a</span> <span class="hljs-attr">href</span>=<span class="hljs-string">&quot;https://example.com&quot;</span>&gt;</span>Vizitează site-ul<span class="hljs-tag">&lt;/<span class="hljs-name">a</span>&gt;</span></code></pre></div><p>Aici:</p>
+<ul>
+<li><code>&lt;a&gt;</code> creează un link.</li>
+<li><code>href</code> este un atribut.</li>
+<li><code>https://example.com</code> este valoarea atributului.</li>
+<li><code>Vizitează site-ul</code> este textul afișat.</li>
+</ul>
+<p>Un alt exemplu:</p>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">html</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs"><span class="hljs-tag">&lt;<span class="hljs-name">img</span> <span class="hljs-attr">src</span>=<span class="hljs-string">&quot;poza.jpg&quot;</span> <span class="hljs-attr">alt</span>=<span class="hljs-string">&quot;O fotografie cu un peisaj&quot;</span>&gt;</span></code></pre></div><p>Aici:</p>
+<ul>
+<li><code>src</code> indică locația imaginii.</li>
+<li><code>alt</code> oferă o descriere alternativă a imaginii.</li>
+</ul>
+<p>Atributele sunt scrise, de obicei, în tag-ul de deschidere.</p>
+<hr>
+<h2 id="titluri">Titluri</h2>
+<p>HTML oferă șase niveluri de titluri, de la <code>&lt;h1&gt;</code> până la <code>&lt;h6&gt;</code>.</p>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">html</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs"><span class="hljs-tag">&lt;<span class="hljs-name">h1</span>&gt;</span>Titlu principal<span class="hljs-tag">&lt;/<span class="hljs-name">h1</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">h2</span>&gt;</span>Subtitlu<span class="hljs-tag">&lt;/<span class="hljs-name">h2</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">h3</span>&gt;</span>Subtitlu secundar<span class="hljs-tag">&lt;/<span class="hljs-name">h3</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">h4</span>&gt;</span>Titlu de nivel 4<span class="hljs-tag">&lt;/<span class="hljs-name">h4</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">h5</span>&gt;</span>Titlu de nivel 5<span class="hljs-tag">&lt;/<span class="hljs-name">h5</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">h6</span>&gt;</span>Titlu de nivel 6<span class="hljs-tag">&lt;/<span class="hljs-name">h6</span>&gt;</span></code></pre></div><p><code>&lt;h1&gt;</code> reprezintă cel mai important nivel de titlu, iar <code>&lt;h6&gt;</code> cel mai puțin important.</p>
+<p>Titlurile sunt folosite pentru a organiza conținutul într-o ierarhie logică.</p>
+<hr>
+<h2 id="paragrafe">Paragrafe</h2>
+<p>Pentru a crea un paragraf se folosește elementul <code>&lt;p&gt;</code>.</p>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">html</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs"><span class="hljs-tag">&lt;<span class="hljs-name">p</span>&gt;</span>Acesta este un paragraf.<span class="hljs-tag">&lt;/<span class="hljs-name">p</span>&gt;</span></code></pre></div><p>Poți avea mai multe paragrafe:</p>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">html</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs"><span class="hljs-tag">&lt;<span class="hljs-name">p</span>&gt;</span>Primul paragraf.<span class="hljs-tag">&lt;/<span class="hljs-name">p</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">p</span>&gt;</span>Al doilea paragraf.<span class="hljs-tag">&lt;/<span class="hljs-name">p</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">p</span>&gt;</span>Al treilea paragraf.<span class="hljs-tag">&lt;/<span class="hljs-name">p</span>&gt;</span></code></pre></div><hr>
+<h2 id="linkuri">Linkuri</h2>
+<p>Linkurile sunt create folosind elementul <code>&lt;a&gt;</code>.</p>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">html</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs"><span class="hljs-tag">&lt;<span class="hljs-name">a</span> <span class="hljs-attr">href</span>=<span class="hljs-string">&quot;https://example.com&quot;</span>&gt;</span>Deschide site-ul<span class="hljs-tag">&lt;/<span class="hljs-name">a</span>&gt;</span></code></pre></div><p>Atributul <code>href</code> specifică destinația linkului.</p>
+<p>Poți crea și un link către o altă pagină din același site:</p>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">html</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs"><span class="hljs-tag">&lt;<span class="hljs-name">a</span> <span class="hljs-attr">href</span>=<span class="hljs-string">&quot;contact.html&quot;</span>&gt;</span>Contact<span class="hljs-tag">&lt;/<span class="hljs-name">a</span>&gt;</span></code></pre></div><p>Pentru deschiderea unui link într-o filă nouă, se poate folosi:</p>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">html</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs"><span class="hljs-tag">&lt;<span class="hljs-name">a</span> <span class="hljs-attr">href</span>=<span class="hljs-string">&quot;https://example.com&quot;</span> <span class="hljs-attr">target</span>=<span class="hljs-string">&quot;_blank&quot;</span>&gt;</span>
+    Deschide site-ul
+<span class="hljs-tag">&lt;/<span class="hljs-name">a</span>&gt;</span></code></pre></div><hr>
+<h2 id="imagini">Imagini</h2>
+<p>Pentru afișarea unei imagini se folosește elementul <code>&lt;img&gt;</code>.</p>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">html</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs"><span class="hljs-tag">&lt;<span class="hljs-name">img</span> <span class="hljs-attr">src</span>=<span class="hljs-string">&quot;poza.jpg&quot;</span> <span class="hljs-attr">alt</span>=<span class="hljs-string">&quot;O fotografie&quot;</span>&gt;</span></code></pre></div><p>Cele mai importante atribute sunt:</p>
+<ul>
+<li><code>src</code>: locația imaginii</li>
+<li><code>alt</code>: text alternativ care descrie imaginea</li>
+</ul>
+<p>Exemplu:</p>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">html</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs"><span class="hljs-tag">&lt;<span class="hljs-name">img</span>
+    <span class="hljs-attr">src</span>=<span class="hljs-string">&quot;images/peisaj.jpg&quot;</span>
+    <span class="hljs-attr">alt</span>=<span class="hljs-string">&quot;Un peisaj de munte&quot;</span>
+&gt;</span></code></pre></div><p>Atributul <code>alt</code> este important pentru accesibilitate și pentru situațiile în care imaginea nu poate fi afișată.</p>
+<hr>
+<h2 id="liste">Liste</h2>
+<p>HTML permite crearea mai multor tipuri de liste.</p>
+<h3 id="lista-neordonata">Listă neordonată</h3>
+<p>Se folosește <code>&lt;ul&gt;</code> împreună cu <code>&lt;li&gt;</code>:</p>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">html</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs"><span class="hljs-tag">&lt;<span class="hljs-name">ul</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">li</span>&gt;</span>HTML<span class="hljs-tag">&lt;/<span class="hljs-name">li</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">li</span>&gt;</span>CSS<span class="hljs-tag">&lt;/<span class="hljs-name">li</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">li</span>&gt;</span>JavaScript<span class="hljs-tag">&lt;/<span class="hljs-name">li</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">ul</span>&gt;</span></code></pre></div><h3 id="lista-ordonata">Listă ordonată</h3>
+<p>Se folosește <code>&lt;ol&gt;</code> împreună cu <code>&lt;li&gt;</code>:</p>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">html</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs"><span class="hljs-tag">&lt;<span class="hljs-name">ol</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">li</span>&gt;</span>Primul pas<span class="hljs-tag">&lt;/<span class="hljs-name">li</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">li</span>&gt;</span>Al doilea pas<span class="hljs-tag">&lt;/<span class="hljs-name">li</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">li</span>&gt;</span>Al treilea pas<span class="hljs-tag">&lt;/<span class="hljs-name">li</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">ol</span>&gt;</span></code></pre></div><p><code>&lt;li&gt;</code> reprezintă un element individual din listă.</p>
+<hr>
+<h2 id="formatarea-semantica-a-textului">Formatarea semantică a textului</h2>
+<p>HTML oferă elemente care descriu semnificația anumitor porțiuni de text.</p>
+<p>De exemplu:</p>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">html</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs"><span class="hljs-tag">&lt;<span class="hljs-name">strong</span>&gt;</span>Text important<span class="hljs-tag">&lt;/<span class="hljs-name">strong</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">em</span>&gt;</span>Text accentuat<span class="hljs-tag">&lt;/<span class="hljs-name">em</span>&gt;</span></code></pre></div><p><code>&lt;strong&gt;</code> indică faptul că textul are o importanță deosebită.</p>
+<p><code>&lt;em&gt;</code> indică un text care trebuie accentuat.</p>
+<p>Există și alte elemente utile:</p>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">html</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs"><span class="hljs-tag">&lt;<span class="hljs-name">mark</span>&gt;</span>Text evidențiat<span class="hljs-tag">&lt;/<span class="hljs-name">mark</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">small</span>&gt;</span>Text mai puțin important<span class="hljs-tag">&lt;/<span class="hljs-name">small</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">del</span>&gt;</span>Text șters<span class="hljs-tag">&lt;/<span class="hljs-name">del</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">ins</span>&gt;</span>Text adăugat<span class="hljs-tag">&lt;/<span class="hljs-name">ins</span>&gt;</span></code></pre></div><p>Aceste elemente descriu rolul și semnificația conținutului.</p>
+<hr>
+<h2 id="div-si-span">Div și Span</h2>
+<h3 id="div"><code>&lt;div&gt;</code></h3>
+<p><code>&lt;div&gt;</code> este un element generic folosit pentru gruparea altor elemente.</p>
+<p>Exemplu:</p>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">html</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs"><span class="hljs-tag">&lt;<span class="hljs-name">div</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">h2</span>&gt;</span>Titlu<span class="hljs-tag">&lt;/<span class="hljs-name">h2</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">p</span>&gt;</span>Un paragraf.<span class="hljs-tag">&lt;/<span class="hljs-name">p</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">div</span>&gt;</span></code></pre></div><h3 id="span"><code>&lt;span&gt;</code></h3>
+<p><code>&lt;span&gt;</code> este un element generic folosit, de obicei, pentru o porțiune mică de conținut din interiorul unui text.</p>
+<p>Exemplu:</p>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">html</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs"><span class="hljs-tag">&lt;<span class="hljs-name">p</span>&gt;</span>
+    Acesta este un
+    <span class="hljs-tag">&lt;<span class="hljs-name">span</span>&gt;</span>cuvânt<span class="hljs-tag">&lt;/<span class="hljs-name">span</span>&gt;</span>
+    într-un paragraf.
+<span class="hljs-tag">&lt;/<span class="hljs-name">p</span>&gt;</span></code></pre></div><p><code>&lt;div&gt;</code> este folosit, în general, pentru grupuri sau secțiuni mai mari de conținut, în timp ce <code>&lt;span&gt;</code> este folosit pentru porțiuni de conținut inline.</p>
+<hr>
+<h2 id="elemente-semantice">Elemente semantice</h2>
+<p>HTML modern oferă elemente care descriu mai clar rolul unei anumite secțiuni din pagină.</p>
+<p>Printre acestea se numără:</p>
+<ul>
+<li><code>&lt;header&gt;</code>: partea introductivă sau antetul unei pagini ori secțiuni</li>
+<li><code>&lt;nav&gt;</code>: zona de navigare</li>
+<li><code>&lt;main&gt;</code>: conținutul principal al paginii</li>
+<li><code>&lt;section&gt;</code>: o secțiune tematică</li>
+<li><code>&lt;article&gt;</code>: un conținut independent, cum ar fi un articol</li>
+<li><code>&lt;aside&gt;</code>: conținut secundar sau complementar</li>
+<li><code>&lt;footer&gt;</code>: partea de final a unei pagini sau secțiuni</li>
+</ul>
+<p>Exemplu:</p>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">html</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs"><span class="hljs-tag">&lt;<span class="hljs-name">header</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">h1</span>&gt;</span>Site-ul meu<span class="hljs-tag">&lt;/<span class="hljs-name">h1</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">header</span>&gt;</span>
+
+<span class="hljs-tag">&lt;<span class="hljs-name">nav</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">a</span> <span class="hljs-attr">href</span>=<span class="hljs-string">&quot;index.html&quot;</span>&gt;</span>Acasă<span class="hljs-tag">&lt;/<span class="hljs-name">a</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">a</span> <span class="hljs-attr">href</span>=<span class="hljs-string">&quot;contact.html&quot;</span>&gt;</span>Contact<span class="hljs-tag">&lt;/<span class="hljs-name">a</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">nav</span>&gt;</span>
+
+<span class="hljs-tag">&lt;<span class="hljs-name">main</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">section</span>&gt;</span>
+        <span class="hljs-tag">&lt;<span class="hljs-name">h2</span>&gt;</span>Despre mine<span class="hljs-tag">&lt;/<span class="hljs-name">h2</span>&gt;</span>
+        <span class="hljs-tag">&lt;<span class="hljs-name">p</span>&gt;</span>Acesta este conținutul secțiunii.<span class="hljs-tag">&lt;/<span class="hljs-name">p</span>&gt;</span>
+    <span class="hljs-tag">&lt;/<span class="hljs-name">section</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">main</span>&gt;</span>
+
+<span class="hljs-tag">&lt;<span class="hljs-name">footer</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">p</span>&gt;</span>Toate drepturile rezervate.<span class="hljs-tag">&lt;/<span class="hljs-name">p</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">footer</span>&gt;</span></code></pre></div><p>Elementele semantice fac structura documentului mai clară și ajută browserul, motoarele de căutare și tehnologiile de accesibilitate să înțeleagă conținutul.</p>
+<hr>
+<h2 id="formulare">Formulare</h2>
+<p>HTML poate fi folosit pentru crearea formularelor.</p>
+<p>Un formular simplu:</p>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">html</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs"><span class="hljs-tag">&lt;<span class="hljs-name">form</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">label</span> <span class="hljs-attr">for</span>=<span class="hljs-string">&quot;nume&quot;</span>&gt;</span>Nume:<span class="hljs-tag">&lt;/<span class="hljs-name">label</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">input</span> <span class="hljs-attr">type</span>=<span class="hljs-string">&quot;text&quot;</span> <span class="hljs-attr">id</span>=<span class="hljs-string">&quot;nume&quot;</span>&gt;</span>
+
+    <span class="hljs-tag">&lt;<span class="hljs-name">button</span> <span class="hljs-attr">type</span>=<span class="hljs-string">&quot;submit&quot;</span>&gt;</span>Trimite<span class="hljs-tag">&lt;/<span class="hljs-name">button</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">form</span>&gt;</span></code></pre></div><p>Elementele importante sunt:</p>
+<ul>
+<li><code>&lt;form&gt;</code>: definește formularul</li>
+<li><code>&lt;label&gt;</code>: descrie un câmp</li>
+<li><code>&lt;input&gt;</code>: permite introducerea unei valori</li>
+<li><code>&lt;button&gt;</code>: creează un buton</li>
+</ul>
+<p>Există mai multe tipuri de câmpuri:</p>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">html</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs"><span class="hljs-tag">&lt;<span class="hljs-name">input</span> <span class="hljs-attr">type</span>=<span class="hljs-string">&quot;text&quot;</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">input</span> <span class="hljs-attr">type</span>=<span class="hljs-string">&quot;email&quot;</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">input</span> <span class="hljs-attr">type</span>=<span class="hljs-string">&quot;password&quot;</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">input</span> <span class="hljs-attr">type</span>=<span class="hljs-string">&quot;number&quot;</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">input</span> <span class="hljs-attr">type</span>=<span class="hljs-string">&quot;date&quot;</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">input</span> <span class="hljs-attr">type</span>=<span class="hljs-string">&quot;checkbox&quot;</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">input</span> <span class="hljs-attr">type</span>=<span class="hljs-string">&quot;radio&quot;</span>&gt;</span></code></pre></div><p>HTML oferă și alte elemente pentru formulare, precum <code>&lt;textarea&gt;</code> și <code>&lt;select&gt;</code>.</p>
+<hr>
+<h2 id="tabele">Tabele</h2>
+<p>Tabelele pot fi create folosind elemente HTML dedicate.</p>
+<p>Exemplu:</p>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">html</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs"><span class="hljs-tag">&lt;<span class="hljs-name">table</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">tr</span>&gt;</span>
+        <span class="hljs-tag">&lt;<span class="hljs-name">th</span>&gt;</span>Nume<span class="hljs-tag">&lt;/<span class="hljs-name">th</span>&gt;</span>
+        <span class="hljs-tag">&lt;<span class="hljs-name">th</span>&gt;</span>Vârstă<span class="hljs-tag">&lt;/<span class="hljs-name">th</span>&gt;</span>
+    <span class="hljs-tag">&lt;/<span class="hljs-name">tr</span>&gt;</span>
+
+    <span class="hljs-tag">&lt;<span class="hljs-name">tr</span>&gt;</span>
+        <span class="hljs-tag">&lt;<span class="hljs-name">td</span>&gt;</span>Florin<span class="hljs-tag">&lt;/<span class="hljs-name">td</span>&gt;</span>
+        <span class="hljs-tag">&lt;<span class="hljs-name">td</span>&gt;</span>26<span class="hljs-tag">&lt;/<span class="hljs-name">td</span>&gt;</span>
+    <span class="hljs-tag">&lt;/<span class="hljs-name">tr</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">table</span>&gt;</span></code></pre></div><p>Elementele principale sunt:</p>
+<ul>
+<li><code>&lt;table&gt;</code>: definește tabelul</li>
+<li><code>&lt;tr&gt;</code>: definește un rând</li>
+<li><code>&lt;th&gt;</code>: definește o celulă de antet</li>
+<li><code>&lt;td&gt;</code>: definește o celulă de date</li>
+</ul>
+<hr>
+<h2 id="comentarii-html">Comentarii HTML</h2>
+<p>Comentariile sunt texte din cod care nu sunt afișate pe pagină.</p>
+<p>Sintaxa este:</p>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">html</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs"><span class="hljs-comment">&lt;!-- Acesta este un comentariu --&gt;</span></code></pre></div><p>Comentariile pot fi utile pentru a explica anumite părți ale codului sau pentru a organiza un document HTML.</p>
+<hr>
+<h2 id="entitati-html">Entități HTML</h2>
+<p>Unele caractere au o semnificație specială în HTML și trebuie scrise folosind entități HTML.</p>
+<p>De exemplu:</p>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">html</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs"><span class="hljs-symbol">&amp;lt;</span>
+<span class="hljs-symbol">&amp;gt;</span>
+<span class="hljs-symbol">&amp;amp;</span>
+<span class="hljs-symbol">&amp;quot;</span></code></pre></div><p>Acestea reprezintă:</p>
+<ul>
+<li><code>&amp;lt;</code> → <code>&lt;</code></li>
+<li><code>&amp;gt;</code> → <code>&gt;</code></li>
+<li><code>&amp;amp;</code> → <code>&amp;</code></li>
+<li><code>&amp;quot;</code> → <code>&quot;</code></li>
+</ul>
+<p>Un exemplu:</p>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">html</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs"><span class="hljs-tag">&lt;<span class="hljs-name">p</span>&gt;</span>Folosește <span class="hljs-symbol">&amp;lt;</span>p<span class="hljs-symbol">&amp;gt;</span> pentru un paragraf.<span class="hljs-tag">&lt;/<span class="hljs-name">p</span>&gt;</span></code></pre></div><p>Browserul va afișa:</p>
+<blockquote>
+<p>Folosește <code>&lt;p&gt;</code> pentru un paragraf.</p>
+</blockquote>
+<hr>
+<h2 id="html-si-accesibilitatea">HTML și accesibilitatea</h2>
+<p>HTML are un rol important în accesibilitatea paginilor web.</p>
+<p>Folosirea corectă a elementelor HTML ajută persoanele care folosesc tehnologii asistive, precum cititoarele de ecran.</p>
+<p>Este recomandat să:</p>
+<ul>
+<li>folosești titlurile în ordine logică</li>
+<li>folosești elemente semantice</li>
+<li>adaugi atributul <code>alt</code> imaginilor relevante</li>
+<li>asociezi corect etichetele <code>&lt;label&gt;</code> cu câmpurile din formulare</li>
+<li>folosești linkuri descriptive</li>
+<li>păstrezi o structură clară a documentului</li>
+</ul>
+<p>Un HTML bine structurat este mai ușor de înțeles atât pentru oameni, cât și pentru tehnologii.</p>
+<hr>
+<h2 id="un-exemplu-complet-de-structura-html">Un exemplu complet de structură HTML</h2>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">html</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs"><span class="hljs-meta">&lt;!DOCTYPE <span class="hljs-keyword">html</span>&gt;</span>
+<span class="hljs-tag">&lt;<span class="hljs-name">html</span> <span class="hljs-attr">lang</span>=<span class="hljs-string">&quot;ro&quot;</span>&gt;</span>
+
+<span class="hljs-tag">&lt;<span class="hljs-name">head</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">meta</span> <span class="hljs-attr">charset</span>=<span class="hljs-string">&quot;UTF-8&quot;</span>&gt;</span>
+    <span class="hljs-tag">&lt;<span class="hljs-name">title</span>&gt;</span>Pagina mea<span class="hljs-tag">&lt;/<span class="hljs-name">title</span>&gt;</span>
+<span class="hljs-tag">&lt;/<span class="hljs-name">head</span>&gt;</span>
+
+<span class="hljs-tag">&lt;<span class="hljs-name">body</span>&gt;</span>
+
+    <span class="hljs-tag">&lt;<span class="hljs-name">header</span>&gt;</span>
+        <span class="hljs-tag">&lt;<span class="hljs-name">h1</span>&gt;</span>Pagina mea personală<span class="hljs-tag">&lt;/<span class="hljs-name">h1</span>&gt;</span>
+    <span class="hljs-tag">&lt;/<span class="hljs-name">header</span>&gt;</span>
+
+    <span class="hljs-tag">&lt;<span class="hljs-name">nav</span>&gt;</span>
+        <span class="hljs-tag">&lt;<span class="hljs-name">a</span> <span class="hljs-attr">href</span>=<span class="hljs-string">&quot;index.html&quot;</span>&gt;</span>Acasă<span class="hljs-tag">&lt;/<span class="hljs-name">a</span>&gt;</span>
+        <span class="hljs-tag">&lt;<span class="hljs-name">a</span> <span class="hljs-attr">href</span>=<span class="hljs-string">&quot;despre.html&quot;</span>&gt;</span>Despre<span class="hljs-tag">&lt;/<span class="hljs-name">a</span>&gt;</span>
+        <span class="hljs-tag">&lt;<span class="hljs-name">a</span> <span class="hljs-attr">href</span>=<span class="hljs-string">&quot;contact.html&quot;</span>&gt;</span>Contact<span class="hljs-tag">&lt;/<span class="hljs-name">a</span>&gt;</span>
+    <span class="hljs-tag">&lt;/<span class="hljs-name">nav</span>&gt;</span>
+
+    <span class="hljs-tag">&lt;<span class="hljs-name">main</span>&gt;</span>
+
+        <span class="hljs-tag">&lt;<span class="hljs-name">section</span>&gt;</span>
+            <span class="hljs-tag">&lt;<span class="hljs-name">h2</span>&gt;</span>Despre mine<span class="hljs-tag">&lt;/<span class="hljs-name">h2</span>&gt;</span>
+
+            <span class="hljs-tag">&lt;<span class="hljs-name">p</span>&gt;</span>
+                Sunt un developer independent pasionat de tehnologie.
+            <span class="hljs-tag">&lt;/<span class="hljs-name">p</span>&gt;</span>
+
+            <span class="hljs-tag">&lt;<span class="hljs-name">img</span>
+                <span class="hljs-attr">src</span>=<span class="hljs-string">&quot;profil.jpg&quot;</span>
+                <span class="hljs-attr">alt</span>=<span class="hljs-string">&quot;Fotografie de profil&quot;</span>
+            &gt;</span>
+        <span class="hljs-tag">&lt;/<span class="hljs-name">section</span>&gt;</span>
+
+        <span class="hljs-tag">&lt;<span class="hljs-name">section</span>&gt;</span>
+            <span class="hljs-tag">&lt;<span class="hljs-name">h2</span>&gt;</span>Proiectele mele<span class="hljs-tag">&lt;/<span class="hljs-name">h2</span>&gt;</span>
+
+            <span class="hljs-tag">&lt;<span class="hljs-name">ul</span>&gt;</span>
+                <span class="hljs-tag">&lt;<span class="hljs-name">li</span>&gt;</span>Proiectul 1<span class="hljs-tag">&lt;/<span class="hljs-name">li</span>&gt;</span>
+                <span class="hljs-tag">&lt;<span class="hljs-name">li</span>&gt;</span>Proiectul 2<span class="hljs-tag">&lt;/<span class="hljs-name">li</span>&gt;</span>
+                <span class="hljs-tag">&lt;<span class="hljs-name">li</span>&gt;</span>Proiectul 3<span class="hljs-tag">&lt;/<span class="hljs-name">li</span>&gt;</span>
+            <span class="hljs-tag">&lt;/<span class="hljs-name">ul</span>&gt;</span>
+        <span class="hljs-tag">&lt;/<span class="hljs-name">section</span>&gt;</span>
+
+    <span class="hljs-tag">&lt;/<span class="hljs-name">main</span>&gt;</span>
+
+    <span class="hljs-tag">&lt;<span class="hljs-name">footer</span>&gt;</span>
+        <span class="hljs-tag">&lt;<span class="hljs-name">p</span>&gt;</span>Pagina mea personală<span class="hljs-tag">&lt;/<span class="hljs-name">p</span>&gt;</span>
+    <span class="hljs-tag">&lt;/<span class="hljs-name">footer</span>&gt;</span>
+
+<span class="hljs-tag">&lt;/<span class="hljs-name">body</span>&gt;</span>
+
+<span class="hljs-tag">&lt;/<span class="hljs-name">html</span>&gt;</span></code></pre></div><p>Acest exemplu folosește mai multe concepte HTML:</p>
+<ul>
+<li>structura de bază a unui document</li>
+<li>titluri</li>
+<li>paragrafe</li>
+<li>linkuri</li>
+<li>imagini</li>
+<li>liste</li>
+<li>elemente semantice</li>
+<li>atribute HTML</li>
+</ul>
+<hr>
+<h2 id="concluzie">Concluzie</h2>
+<p>HTML este limbajul folosit pentru a defini <strong>structura și semnificația conținutului unei pagini web</strong>.</p>
+<p>Cu HTML poți defini:</p>
+<ul>
+<li>structura documentului</li>
+<li>titluri și paragrafe</li>
+<li>imagini</li>
+<li>linkuri</li>
+<li>liste</li>
+<li>formulare</li>
+<li>tabele</li>
+<li>secțiuni semantice</li>
+<li>conținut multimedia</li>
+</ul>
+<p>Pentru a învăța HTML, este important să înțelegi mai întâi cum funcționează elementele, tag-urile, atributele și structura unui document.</p>
+<p>HTML reprezintă fundația unei pagini web. După ce înțelegi cum să construiești structura corectă a unui document, poți aprofunda separat tehnologiile care se ocupă de aspectul vizual și de comportamentul interactiv al paginii.</p>
+</div></div></main>
+<footer class="site-footer">
+<div class="site-footer-inner">
+<div><div class="footer-brand"><a class="footer-logo" href="/en/"><span class="brand-txt"><em>Florin</em>Dev</span></a></div><div class="footer-tag">Independent software, modding and localization projects.</div></div>
+<div class="footer-links"><a href="/en/">Home</a><a href="/en/projects/">Projects</a><a href="/en/about/">About</a><a href="/en/privacy/">Privacy</a><a href="/en/terms/">Terms</a><button type="button" class="footer-privacy-btn" data-privacy>Cookie settings</button></div>
+<div class="footer-social"><a class="footer-social-btn" href="https://github.com/floringhitun223" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg></a><a class="footer-social-btn" href="https://discord.com/users/snailman12" target="_blank" rel="noopener" title="Discord" aria-label="Discord"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057c.002.022.015.043.031.056a19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03z"/></svg></a><a class="footer-social-btn" href="https://www.youtube.com/@tommy-verceti223" target="_blank" rel="noopener" title="YouTube" aria-label="YouTube"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a></div>
+<div class="footer-extra"><div class="fx-row"><span class="fx-item"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10" /> <path d="M3 7l9 6l9 -6" /></svg><a href="mailto:florinnghitun@gmail.com">florinnghitun@gmail.com</a></span></div></div>
+<div class="footer-copy">&copy; 2026 FlorinDev. All rights reserved.</div>
+</div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-cards="bordered" data-buttons="solid" data-nav="blur" data-hero="split">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data: blob: https:; media-src 'self' blob: https:; connect-src 'self' https://vast-chimp-3549.florinnghitun.deno.net https://api.github.com https://raw.githubusercontent.com https://github.com https://objects.githubusercontent.com https://release-assets.githubusercontent.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; manifest-src 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>cordova-plugin-native-browser · FlorinDev</title>
+<meta name="description" content="cordova plugin native browser Un plugin Cordova pentru Android care redă un overlay nativ WebView direct deasupra aplicației tale Cordova — cu gestionare completă a taburilor, des…">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://florindev.ro/en/projects/cordova-plugin-native-browser/">
+<link rel="alternate" hreflang="ro" href="https://florindev.ro/proiecte/cordova-plugin-native-browser/">
+<link rel="alternate" hreflang="en" href="https://florindev.ro/en/projects/cordova-plugin-native-browser/">
+<link rel="alternate" hreflang="x-default" href="https://florindev.ro/proiecte/cordova-plugin-native-browser/">
+<meta property="og:type" content="article"><meta property="og:site_name" content="FlorinDev">
+<meta property="og:title" content="cordova-plugin-native-browser · FlorinDev"><meta property="og:description" content="cordova plugin native browser Un plugin Cordova pentru Android care redă un overlay nativ WebView direct deasupra aplicației tale Cordova — cu gestionare completă a taburilor, des…"><meta property="og:url" content="https://florindev.ro/en/projects/cordova-plugin-native-browser/">
+<meta property="og:image" content="https://github.com/floringhitun223/florindevassets/blob/main/plugin-browser-hero.png?raw=true"><meta name="twitter:image" content="https://github.com/floringhitun223/florindevassets/blob/main/plugin-browser-hero.png?raw=true"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#15140f">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="manifest" href="/site.webmanifest">
+<link rel="stylesheet" href="/vendor/fonts/schibsted.css"><link rel="stylesheet" href="/vendor/fonts/fonts.css">
+<link rel="stylesheet" href="/assets/site.css?v=397bcc1c4d"><link rel="stylesheet" href="/assets/theme.css?v=fclz53"><link rel="stylesheet" href="/vendor/hljs/github-dark.min.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"cordova-plugin-native-browser","description":"cordova plugin native browser Un plugin Cordova pentru Android care redă un overlay nativ WebView direct deasupra aplicației tale Cordova — cu gestionare completă a taburilor, des…","image":"https://github.com/floringhitun223/florindevassets/blob/main/plugin-browser-hero.png?raw=true","url":"https://florindev.ro/en/projects/cordova-plugin-native-browser/","softwareVersion":"v1.0.0","dateModified":"2026-07-26T21:52:29.000Z","author":{"@type":"Person","name":"Florin Ghitun"}}</script>
+<script type="application/json" id="fd-cfg">{"lang":"en","deno":"https://vast-chimp-3549.florinnghitun.deno.net","ga":"G-X72TVMETLR","gate":5,"support":{"paypal":"https://paypal.me/daron12980","kofi":"https://ko-fi.com/floringhitun"},"counts":true,"legal":{"privacy":{"v":"1.02","at":1791107514,"url":"/en/privacy/","note":""},"terms":{"v":"1.02","at":1791107528,"url":"/en/terms/","note":""}},"privacyUrl":"/en/privacy/","backTop":true,"langs":["ro","en"],"primary":"ro","auto":true,"homes":{"ro":"/","en":"/en/"},"page":"project","id":"cordova-plugin-native-browser","alt":{"ro":"/proiecte/cordova-plugin-native-browser/","en":"/en/projects/cordova-plugin-native-browser/"},"proj":{"id":"cordova-plugin-native-browser","name":"cordova-plugin-native-browser","cover":"https://github.com/floringhitun223/florindevassets/blob/main/plugin-browser-hero.png?raw=true","repo":"https://github.com/floringhitun223/cordova-plugin-native-browser","ver":"v1.0.0"}}</script>
+<script src="/assets/site.js?v=397bcc1c4d" defer></script>
+</head>
+<body class="" data-page="project">
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="titlebar"><div class="tb-title">FlorinDev - florindev.ro</div><div class="tb-social" id="tb-social"><a class="tb-social-btn" href="https://github.com/floringhitun223" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg></a><a class="tb-social-btn" href="https://discord.com/users/snailman12" target="_blank" rel="noopener" title="Discord" aria-label="Discord"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057c.002.022.015.043.031.056a19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03z"/></svg></a><a class="tb-social-btn" href="https://www.youtube.com/@tommy-verceti223" target="_blank" rel="noopener" title="YouTube" aria-label="YouTube"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a></div><div class="tb-support"><a class="tb-support-btn" href="https://paypal.me/daron12980" target="_blank" rel="noopener" title="Support on PayPal"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"> <path d="M7.076 21.337H2.47a.641.641 0 0 1-.633-.74L4.944.901C5.026.382 5.474 0 5.998 0h7.46c2.57 0 4.578.543 5.69 1.81 1.01 1.15 1.304 2.42 1.012 4.287-.023.143-.047.288-.077.437-.983 5.05-4.349 6.797-8.647 6.797h-2.19c-.524 0-.968.382-1.05.9l-1.12 7.106zm14.146-14.42a3.35 3.35 0 0 0-.607-.541c-.013.076-.026.175-.041.254-.59 3.025-2.566 6.082-8.558 6.082H9.828l-1.182 7.496h3.309l.324-2.05.02-.127.372-2.358.024-.13h.312c4.028 0 7.187-1.638 8.115-6.376.39-2.01.087-3.308-.9-4.35z"/> </svg><span>PayPal</span></a><a class="tb-support-btn tb-kofi" href="https://ko-fi.com/floringhitun" target="_blank" rel="noopener" title="Support on Ko-fi"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"> <path d="M23.881 8.948c-.773-4.085-4.859-4.593-4.859-4.593H.723c-.604 0-.679.798-.679.798s-.082 7.324-.022 11.822c.164 2.424 2.586 2.672 2.586 2.672s8.267-.023 11.966-.049c2.438-.426 2.683-2.566 2.658-3.734 4.352.24 7.422-2.831 6.649-6.916zm-11.062 3.511c-1.246 1.453-4.011 3.976-4.011 3.976s-.121.119-.31.023c-.076-.057-.108-.09-.108-.09-.443-.441-3.368-3.049-4.034-3.954-.709-.965-1.041-2.7-.091-3.71.951-1.01 3.005-1.086 4.363.407 0 0 1.565-1.782 3.468-.963 1.904.82 1.832 2.98.723 4.311zm6.173.478c-.928.116-1.682-.652-1.682-.652V7.986h1.77c.928.116 1.682.878 1.682 1.816 0 .937-.753 1.699-1.77 1.135z"/> </svg><span>Ko-fi</span></a></div></div>
+<nav class="site-nav">
+<button class="nav-burger" id="nav-burger" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
+<a class="nav-brand" href="/en/"><span class="brand-txt"><em>Florin</em>Dev</span></a>
+<div class="nav-links" id="nav-links">
+<div class="nav-item"><a class="nav-btn" href="/en/">Home</a></div>
+<div class="nav-item active"><a class="nav-btn" href="/en/projects/" aria-current="page">Projects</a></div>
+<div class="nav-item"><a class="nav-btn" href="/en/about/">About</a></div>
+<div class="nav-drawer-foot"><div class="tb-social"><a class="tb-social-btn" href="https://github.com/floringhitun223" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg></a><a class="tb-social-btn" href="https://discord.com/users/snailman12" target="_blank" rel="noopener" title="Discord" aria-label="Discord"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057c.002.022.015.043.031.056a19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03z"/></svg></a><a class="tb-social-btn" href="https://www.youtube.com/@tommy-verceti223" target="_blank" rel="noopener" title="YouTube" aria-label="YouTube"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a></div><div class="tb-support"><a class="tb-support-btn" href="https://paypal.me/daron12980" target="_blank" rel="noopener" title="Support on PayPal"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"> <path d="M7.076 21.337H2.47a.641.641 0 0 1-.633-.74L4.944.901C5.026.382 5.474 0 5.998 0h7.46c2.57 0 4.578.543 5.69 1.81 1.01 1.15 1.304 2.42 1.012 4.287-.023.143-.047.288-.077.437-.983 5.05-4.349 6.797-8.647 6.797h-2.19c-.524 0-.968.382-1.05.9l-1.12 7.106zm14.146-14.42a3.35 3.35 0 0 0-.607-.541c-.013.076-.026.175-.041.254-.59 3.025-2.566 6.082-8.558 6.082H9.828l-1.182 7.496h3.309l.324-2.05.02-.127.372-2.358.024-.13h.312c4.028 0 7.187-1.638 8.115-6.376.39-2.01.087-3.308-.9-4.35z"/> </svg><span>PayPal</span></a><a class="tb-support-btn tb-kofi" href="https://ko-fi.com/floringhitun" target="_blank" rel="noopener" title="Support on Ko-fi"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"> <path d="M23.881 8.948c-.773-4.085-4.859-4.593-4.859-4.593H.723c-.604 0-.679.798-.679.798s-.082 7.324-.022 11.822c.164 2.424 2.586 2.672 2.586 2.672s8.267-.023 11.966-.049c2.438-.426 2.683-2.566 2.658-3.734 4.352.24 7.422-2.831 6.649-6.916zm-11.062 3.511c-1.246 1.453-4.011 3.976-4.011 3.976s-.121.119-.31.023c-.076-.057-.108-.09-.108-.09-.443-.441-3.368-3.049-4.034-3.954-.709-.965-1.041-2.7-.091-3.71.951-1.01 3.005-1.086 4.363.407 0 0 1.565-1.782 3.468-.963 1.904.82 1.832 2.98.723 4.311zm6.173.478c-.928.116-1.682-.652-1.682-.652V7.986h1.77c.928.116 1.682.878 1.682 1.816 0 .937-.753 1.699-1.77 1.135z"/> </svg><span>Ko-fi</span></a></div></div>
+</div>
+<div class="nav-lang" role="group" aria-label="Language"><a class="nav-lang-btn" href="/proiecte/cordova-plugin-native-browser/" data-lang="ro" hreflang="ro" lang="ro">RO</a><a class="nav-lang-btn active" href="/en/projects/cordova-plugin-native-browser/" data-lang="en" hreflang="en" lang="en" aria-current="true">EN</a></div>
+</nav>
+<div class="nav-scrim" id="nav-scrim"></div>
+<main class="page page-proj" id="main"><article class="proj-wrap">
+<div class="proj-header"><div class="proj-header-left"><a class="proj-back" href="/en/projects/"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6l6 6" /></svg><span>Projects</span></a>
+<div class="proj-breadcrumb"><span class="proj-breadcrumb-sep">/</span><span id="proj-title-crumb">cordova-plugin-native-browser</span></div></div>
+<div class="proj-header-right"><span class="status-pill pill-done">Completed</span></div></div>
+<div class="proj-hero" id="proj-hero" style="background:#111">
+<div class="proj-hero-art" id="proj-hero-art"><div class="pc-track"><div class="pc-slide is-active" aria-hidden="false"><img src="https://github.com/floringhitun223/florindevassets/blob/main/plugin-browser-hero.png?raw=true" alt="cordova-plugin-native-browser" draggable="false" fetchpriority="high"></div></div></div><div class="proj-hero-overlay"></div><div class="pc-ctrl" id="proj-hero-ctrl"></div>
+<div class="proj-hero-content"><h1 class="proj-hero-name">cordova-plugin-native-browser</h1><div class="proj-hero-meta">Florin Ghitun</div>
+<div class="proj-hero-authors"><span class="author-chip"><span class="author-avatar" style="background:#0ea5e9">F</span>Florin Ghitun</span></div><a class="btn btn-download btn-download-hero" href="https://github.com/floringhitun223/cordova-plugin-native-browser/archive/refs/heads/main.zip" data-dl="cordova-plugin-native-browser" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2 -2v-2" /> <path d="M7 11l5 5l5 -5" /> <path d="M12 4l0 12" /></svg><span>Download</span></a></div>
+</div>
+<div class="proj-facts" id="proj-facts"><div class="pf-item"><span class="pf-ico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 7.5a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" /> <path d="M3 6v5.172a2 2 0 0 0 .586 1.414l7.71 7.71a2.41 2.41 0 0 0 3.408 0l5.592 -5.592a2.41 2.41 0 0 0 0 -3.408l-7.71 -7.71a2 2 0 0 0 -1.414 -.586h-5.172a3 3 0 0 0 -3 3" /></svg></span><div class="pf-txt"><span class="pf-val">v1.0.0</span><span class="pf-lbl">Version</span></div></div><div class="pf-item"><span class="pf-ico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" /> <path d="M12 7v5l3 3" /></svg></span><div class="pf-txt"><span class="pf-val"><span data-rel="1785102749">26 July 2026</span></span><span class="pf-lbl">Updated</span></div></div><div class="pf-item proj-dl-count" data-dl-count="cordova-plugin-native-browser"><span class="pf-val"></span><span class="pf-ico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2 -2v-2" /> <path d="M7 11l5 5l5 -5" /> <path d="M12 4l0 12" /></svg></span><div class="pf-txt"><span class="pf-lbl">Downloads</span></div></div><div class="pf-item"><span class="pf-ico"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v4a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -4" /> <path d="M14 5a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v4a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -4" /> <path d="M4 15a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v4a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -4" /> <path d="M14 15a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v4a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -4" /></svg></span><div class="pf-txt"><span class="pf-val">Plugins › Cordova</span><span class="pf-lbl">Category</span></div></div></div>
+<div class="proj-desc-row"><div class="proj-desc" id="proj-desc"><div class="proj-desc-inner md-prose"><h1 id="cordova-plugin-native-browser">cordova-plugin-native-browser</h1>
+<p>Un plugin Cordova pentru Android care redă un <strong>overlay nativ WebView</strong> direct deasupra aplicației tale Cordova — cu gestionare completă a taburilor, descărcări de fișiere, istoric de navigare, gestionare SSL, fullscreen video și meniuri contextuale la apăsare lungă.</p>
+<h2 id="platforme-suportate">Platforme suportate</h2>
+<ul>
+<li>Android (API 21+)</li>
+</ul>
+<h2 id="instalare">Instalare</h2>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">bash</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs">cordova plugin add cordova-plugin-native-browser</code></pre></div><p>Sau de pe GitHub:</p>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">bash</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs">cordova plugin add https://github.com/floringhitun223/cordova-plugin-native-browser</code></pre></div><hr>
+<h2 id="cum-functioneaza">Cum funcționează</h2>
+<p>Plugin-ul creează un <code>FrameLayout</code> nativ Android care se află <strong>deasupra</strong> WebView-ului Cordova. Aceasta înseamnă că browserul se redă la nivel de sistem de operare — nu într-un iframe — oferindu-ți performanță nativă completă, descărcări reale și suport adecvat pentru video/media.</p>
+<p>Stratul tău JS controlează overlay-ul prin comenzi și primește toată activitatea browserului înapoi printr-un singur callback persistent de eveniment.</p>
+<hr>
+<h2 id="api">API</h2>
+<h3 id="open-url-x-y-width-height-onevent-onerror"><code>open(url, x, y, width, height, onEvent, onError)</code></h3>
+<p>Deschide overlay-ul browserului. Toate evenimentele ulterioare sunt livrate la <code>onEvent</code>.</p>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">javascript</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs">cordova.<span class="hljs-property">plugins</span>.<span class="hljs-property">NativeBrowser</span>.<span class="hljs-title function_">open</span>(
+    <span class="hljs-string">&#x27;https://www.google.com&#x27;</span>,
+    <span class="hljs-number">0</span>,                          <span class="hljs-comment">// x în dp</span>
+    <span class="hljs-number">100</span>,                        <span class="hljs-comment">// y în dp</span>
+    <span class="hljs-variable language_">window</span>.<span class="hljs-property">screen</span>.<span class="hljs-property">width</span>,        <span class="hljs-comment">// lățime în dp</span>
+    <span class="hljs-variable language_">window</span>.<span class="hljs-property">screen</span>.<span class="hljs-property">height</span> - <span class="hljs-number">100</span>, <span class="hljs-comment">// înălțime în dp</span>
+    <span class="hljs-keyword">function</span>(<span class="hljs-params">event</span>) {
+        <span class="hljs-title function_">handleBrowserEvent</span>(event);
+    },
+    <span class="hljs-keyword">function</span>(<span class="hljs-params">error</span>) {
+        <span class="hljs-variable language_">console</span>.<span class="hljs-title function_">error</span>(<span class="hljs-string">&#x27;Eroare fatală:&#x27;</span>, error);
+    }
+);</code></pre></div><blockquote>
+<p><strong>Sfat:</strong> Apelează <code>open()</code> o singură dată. Dacă overlay-ul este deja deschis, se repozițonează și navighează fără a crea o a doua instanță.</p>
+</blockquote>
+<hr>
+<h3 id="navigate-url-success-error"><code>navigate(url, success, error)</code></h3>
+<p>Navighează tabul activ la un URL nou.</p>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">javascript</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs">cordova.<span class="hljs-property">plugins</span>.<span class="hljs-property">NativeBrowser</span>.<span class="hljs-title function_">navigate</span>(<span class="hljs-string">&#x27;https://github.com&#x27;</span>, <span class="hljs-literal">null</span>, <span class="hljs-literal">null</span>);</code></pre></div><hr>
+<h3 id="goback-success-error-goforward-success-error"><code>goBack(success, error)</code> / <code>goForward(success, error)</code></h3>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">javascript</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs">cordova.<span class="hljs-property">plugins</span>.<span class="hljs-property">NativeBrowser</span>.<span class="hljs-title function_">goBack</span>(<span class="hljs-literal">null</span>, <span class="hljs-literal">null</span>);
+cordova.<span class="hljs-property">plugins</span>.<span class="hljs-property">NativeBrowser</span>.<span class="hljs-title function_">goForward</span>(<span class="hljs-literal">null</span>, <span class="hljs-literal">null</span>);</code></pre></div><blockquote>
+<p>Urmărește <code>canGoBack</code> / <code>canGoForward</code> din evenimentele <code>navState</code> pentru a activa/dezactiva butoanele tale.</p>
+</blockquote>
+<hr>
+<h3 id="reload-success-error"><code>reload(success, error)</code></h3>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">javascript</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs">cordova.<span class="hljs-property">plugins</span>.<span class="hljs-property">NativeBrowser</span>.<span class="hljs-title function_">reload</span>(<span class="hljs-literal">null</span>, <span class="hljs-literal">null</span>);</code></pre></div><hr>
+<h3 id="setrect-x-y-width-height-success-error"><code>setRect(x, y, width, height, success, error)</code></h3>
+<p>Repozițonează sau redimensionează overlay-ul la rulare.</p>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">javascript</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs">cordova.<span class="hljs-property">plugins</span>.<span class="hljs-property">NativeBrowser</span>.<span class="hljs-title function_">setRect</span>(<span class="hljs-number">0</span>, <span class="hljs-number">56</span>, <span class="hljs-number">400</span>, <span class="hljs-number">700</span>, <span class="hljs-literal">null</span>, <span class="hljs-literal">null</span>);</code></pre></div><hr>
+<h3 id="show-success-error-hide-success-error"><code>show(success, error)</code> / <code>hide(success, error)</code></h3>
+<p>Afișează sau ascunde overlay-ul fără a-l distruge. Folosește <code>hide()</code> când afișezi interfață HTML deasupra (sugestii, ecrane de eroare).</p>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">javascript</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs">cordova.<span class="hljs-property">plugins</span>.<span class="hljs-property">NativeBrowser</span>.<span class="hljs-title function_">hide</span>(<span class="hljs-literal">null</span>, <span class="hljs-literal">null</span>); <span class="hljs-comment">// afișează interfața JS deasupra</span>
+cordova.<span class="hljs-property">plugins</span>.<span class="hljs-property">NativeBrowser</span>.<span class="hljs-title function_">show</span>(<span class="hljs-literal">null</span>, <span class="hljs-literal">null</span>); <span class="hljs-comment">// restaurează vizualizarea nativă</span></code></pre></div><hr>
+<h3 id="close-success-error"><code>close(success, error)</code></h3>
+<p>Distruge toate taburile și elimină complet overlay-ul.</p>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">javascript</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs">cordova.<span class="hljs-property">plugins</span>.<span class="hljs-property">NativeBrowser</span>.<span class="hljs-title function_">close</span>(<span class="hljs-literal">null</span>, <span class="hljs-literal">null</span>);</code></pre></div><hr>
+<h3 id="newtab-url-success-error"><code>newTab(url, success, error)</code></h3>
+<p>Deschide un tab nou.</p>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">javascript</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs">cordova.<span class="hljs-property">plugins</span>.<span class="hljs-property">NativeBrowser</span>.<span class="hljs-title function_">newTab</span>(<span class="hljs-string">&#x27;https://youtube.com&#x27;</span>, <span class="hljs-literal">null</span>, <span class="hljs-literal">null</span>);</code></pre></div><hr>
+<h3 id="switchtab-nativetabid-success-error"><code>switchTab(nativeTabId, success, error)</code></h3>
+<p>Comută tabul nativ activ. Folosește <code>tabId</code> din evenimentele <code>tabCreated</code>.</p>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">javascript</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs">cordova.<span class="hljs-property">plugins</span>.<span class="hljs-property">NativeBrowser</span>.<span class="hljs-title function_">switchTab</span>(<span class="hljs-string">&#x27;tab-2&#x27;</span>, <span class="hljs-literal">null</span>, <span class="hljs-literal">null</span>);</code></pre></div><hr>
+<h3 id="closetab-nativetabid-success-error"><code>closeTab(nativeTabId, success, error)</code></h3>
+<p>Închide un tab după ID-ul său nativ.</p>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">javascript</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs">cordova.<span class="hljs-property">plugins</span>.<span class="hljs-property">NativeBrowser</span>.<span class="hljs-title function_">closeTab</span>(<span class="hljs-string">&#x27;tab-1&#x27;</span>, <span class="hljs-literal">null</span>, <span class="hljs-literal">null</span>);</code></pre></div><hr>
+<h2 id="evenimente">Evenimente</h2>
+<p>Toate evenimentele sosesc în callback-ul <code>onEvent</code> transmis la <code>open()</code>.</p>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">javascript</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs"><span class="hljs-keyword">function</span> <span class="hljs-title function_">handleBrowserEvent</span>(<span class="hljs-params">event</span>) {
+    <span class="hljs-keyword">switch</span> (event.<span class="hljs-property">type</span>) {
+        <span class="hljs-keyword">case</span> <span class="hljs-string">&#x27;tabCreated&#x27;</span>:       <span class="hljs-keyword">break</span>;
+        <span class="hljs-keyword">case</span> <span class="hljs-string">&#x27;tabActivated&#x27;</span>:     <span class="hljs-keyword">break</span>;
+        <span class="hljs-keyword">case</span> <span class="hljs-string">&#x27;tabClosed&#x27;</span>:        <span class="hljs-keyword">break</span>;
+        <span class="hljs-keyword">case</span> <span class="hljs-string">&#x27;pageStarted&#x27;</span>:      <span class="hljs-keyword">break</span>;
+        <span class="hljs-keyword">case</span> <span class="hljs-string">&#x27;pageFinished&#x27;</span>:     <span class="hljs-keyword">break</span>;
+        <span class="hljs-keyword">case</span> <span class="hljs-string">&#x27;pageError&#x27;</span>:        <span class="hljs-keyword">break</span>;
+        <span class="hljs-keyword">case</span> <span class="hljs-string">&#x27;titleChanged&#x27;</span>:     <span class="hljs-keyword">break</span>;
+        <span class="hljs-keyword">case</span> <span class="hljs-string">&#x27;navState&#x27;</span>:         <span class="hljs-keyword">break</span>;
+        <span class="hljs-keyword">case</span> <span class="hljs-string">&#x27;newTabRequested&#x27;</span>:  <span class="hljs-keyword">break</span>;
+        <span class="hljs-keyword">case</span> <span class="hljs-string">&#x27;downloadStarted&#x27;</span>:  <span class="hljs-keyword">break</span>;
+        <span class="hljs-keyword">case</span> <span class="hljs-string">&#x27;downloadProgress&#x27;</span>: <span class="hljs-keyword">break</span>;
+        <span class="hljs-keyword">case</span> <span class="hljs-string">&#x27;downloadFinished&#x27;</span>: <span class="hljs-keyword">break</span>;
+        <span class="hljs-keyword">case</span> <span class="hljs-string">&#x27;downloadError&#x27;</span>:    <span class="hljs-keyword">break</span>;
+    }
+}</code></pre></div><h3 id="referinta-evenimente">Referință evenimente</h3>
+<table>
+<thead>
+<tr>
+<th><code>event.type</code></th>
+<th>Câmpuri cheie</th>
+<th>Descriere</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>tabCreated</code></td>
+<td><code>tabId</code></td>
+<td>Un nou tab nativ a fost creat. Mapează-l la ID-ul tău JS de tab.</td>
+</tr>
+<tr>
+<td><code>tabActivated</code></td>
+<td><code>tabId</code>, <code>url</code></td>
+<td>Un tab a fost adus în prim-plan.</td>
+</tr>
+<tr>
+<td><code>tabClosed</code></td>
+<td><code>tabId</code></td>
+<td>Un tab a fost distrus.</td>
+</tr>
+<tr>
+<td><code>pageStarted</code></td>
+<td><code>tabId</code>, <code>url</code></td>
+<td>Pagina a început să se încarce.</td>
+</tr>
+<tr>
+<td><code>pageFinished</code></td>
+<td><code>tabId</code>, <code>url</code></td>
+<td>Pagina s-a încărcat complet.</td>
+</tr>
+<tr>
+<td><code>pageError</code></td>
+<td><code>tabId</code>, <code>url</code>, <code>errorCode</code>, <code>description</code></td>
+<td>Pagina nu s-a putut încărca.</td>
+</tr>
+<tr>
+<td><code>titleChanged</code></td>
+<td><code>tabId</code>, <code>title</code></td>
+<td><code>&lt;title&gt;</code>-ul paginii s-a schimbat.</td>
+</tr>
+<tr>
+<td><code>navState</code></td>
+<td><code>tabId</code>, <code>canGoBack</code>, <code>canGoForward</code></td>
+<td>Disponibilitatea înapoi/înainte s-a schimbat.</td>
+</tr>
+<tr>
+<td><code>newTabRequested</code></td>
+<td><code>tabId</code>, <code>url</code></td>
+<td><code>target=&quot;_blank&quot;</code> sau <code>window.open()</code> a fost declanșat.</td>
+</tr>
+<tr>
+<td><code>downloadStarted</code></td>
+<td><code>url</code>, <code>mimetype</code>, <code>contentLength</code>, <code>path</code></td>
+<td>Descărcarea a început.</td>
+</tr>
+<tr>
+<td><code>downloadProgress</code></td>
+<td><code>url</code>, <code>progress</code></td>
+<td>Progresul descărcării (0–100, -1 dacă este necunoscut). Se declanșează ~o dată pe secundă.</td>
+</tr>
+<tr>
+<td><code>downloadFinished</code></td>
+<td><code>url</code>, <code>mimetype</code>, <code>path</code></td>
+<td>Descărcarea s-a finalizat. <code>path</code> este URI-ul local al fișierului.</td>
+</tr>
+<tr>
+<td><code>downloadError</code></td>
+<td><code>url</code>, <code>mimetype</code>, <code>path</code></td>
+<td>Descărcarea a eșuat. <code>path</code> conține motivul erorii.</td>
+</tr>
+</tbody></table>
+<hr>
+<h2 id="cazuri-de-utilizare">Cazuri de utilizare</h2>
+<h3 id="butoane-inapoi-inainte">Butoane Înapoi / Înainte</h3>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">javascript</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs"><span class="hljs-keyword">const</span> btnBack    = <span class="hljs-variable language_">document</span>.<span class="hljs-title function_">getElementById</span>(<span class="hljs-string">&#x27;btn-back&#x27;</span>);
+<span class="hljs-keyword">const</span> btnForward = <span class="hljs-variable language_">document</span>.<span class="hljs-title function_">getElementById</span>(<span class="hljs-string">&#x27;btn-forward&#x27;</span>);
+
+<span class="hljs-comment">// În handler-ul tău de eveniment:</span>
+<span class="hljs-keyword">if</span> (event.<span class="hljs-property">type</span> === <span class="hljs-string">&#x27;navState&#x27;</span>) {
+    btnBack.<span class="hljs-property">disabled</span>    = !event.<span class="hljs-property">canGoBack</span>;
+    btnForward.<span class="hljs-property">disabled</span> = !event.<span class="hljs-property">canGoForward</span>;
+}
+
+btnBack.<span class="hljs-title function_">addEventListener</span>(<span class="hljs-string">&#x27;click&#x27;</span>,    <span class="hljs-function">() =&gt;</span> cordova.<span class="hljs-property">plugins</span>.<span class="hljs-property">NativeBrowser</span>.<span class="hljs-title function_">goBack</span>(<span class="hljs-literal">null</span>, <span class="hljs-literal">null</span>));
+btnForward.<span class="hljs-title function_">addEventListener</span>(<span class="hljs-string">&#x27;click&#x27;</span>, <span class="hljs-function">() =&gt;</span> cordova.<span class="hljs-property">plugins</span>.<span class="hljs-property">NativeBrowser</span>.<span class="hljs-title function_">goForward</span>(<span class="hljs-literal">null</span>, <span class="hljs-literal">null</span>));</code></pre></div><hr>
+<h3 id="bara-de-progres">Bară de progres</h3>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">javascript</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs"><span class="hljs-keyword">function</span> <span class="hljs-title function_">showProgress</span>(<span class="hljs-params"></span>) {
+    track.<span class="hljs-property">style</span>.<span class="hljs-property">width</span> = <span class="hljs-string">&#x27;0%&#x27;</span>;
+    track.<span class="hljs-property">style</span>.<span class="hljs-property">transition</span> = <span class="hljs-string">&#x27;width 2s ease&#x27;</span>;
+    <span class="hljs-built_in">setTimeout</span>(<span class="hljs-function">() =&gt;</span> { track.<span class="hljs-property">style</span>.<span class="hljs-property">width</span> = <span class="hljs-string">&#x27;80%&#x27;</span>; }, <span class="hljs-number">50</span>);
+}
+
+<span class="hljs-keyword">function</span> <span class="hljs-title function_">hideProgress</span>(<span class="hljs-params"></span>) {
+    track.<span class="hljs-property">style</span>.<span class="hljs-property">width</span> = <span class="hljs-string">&#x27;100%&#x27;</span>;
+    <span class="hljs-built_in">setTimeout</span>(<span class="hljs-function">() =&gt;</span> { track.<span class="hljs-property">style</span>.<span class="hljs-property">width</span> = <span class="hljs-string">&#x27;0%&#x27;</span>; }, <span class="hljs-number">300</span>);
+}
+
+<span class="hljs-keyword">if</span> (event.<span class="hljs-property">type</span> === <span class="hljs-string">&#x27;pageStarted&#x27;</span>)  <span class="hljs-title function_">showProgress</span>();
+<span class="hljs-keyword">if</span> (event.<span class="hljs-property">type</span> === <span class="hljs-string">&#x27;pageFinished&#x27;</span>) <span class="hljs-title function_">hideProgress</span>();
+<span class="hljs-keyword">if</span> (event.<span class="hljs-property">type</span> === <span class="hljs-string">&#x27;pageError&#x27;</span>)    <span class="hljs-title function_">hideProgress</span>();</code></pre></div><hr>
+<h3 id="gestionarea-taburilor">Gestionarea taburilor</h3>
+<p><code>newTab()</code> declanșează un eveniment <code>tabCreated</code> asincron. Stochează <code>pendingNative: true</code> pe tabul tău JS și leagă-l când sosește evenimentul:</p>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">javascript</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs"><span class="hljs-keyword">const</span> tabsState = {};
+<span class="hljs-keyword">let</span> activeTabId = <span class="hljs-literal">null</span>;
+
+<span class="hljs-keyword">function</span> <span class="hljs-title function_">addTab</span>(<span class="hljs-params">url</span>) {
+    <span class="hljs-keyword">const</span> tabId = <span class="hljs-string">&#x27;tab-&#x27;</span> + <span class="hljs-title class_">Date</span>.<span class="hljs-title function_">now</span>();
+    tabsState[tabId] = { url, <span class="hljs-attr">nativeTabId</span>: <span class="hljs-literal">null</span>, <span class="hljs-attr">pendingNative</span>: <span class="hljs-literal">true</span> };
+    cordova.<span class="hljs-property">plugins</span>.<span class="hljs-property">NativeBrowser</span>.<span class="hljs-title function_">newTab</span>(url, <span class="hljs-literal">null</span>, <span class="hljs-literal">null</span>);
+}
+
+<span class="hljs-keyword">function</span> <span class="hljs-title function_">removeTab</span>(<span class="hljs-params">tabId</span>) {
+    <span class="hljs-keyword">const</span> state = tabsState[tabId];
+    <span class="hljs-keyword">if</span> (state?.<span class="hljs-property">nativeTabId</span>) {
+        cordova.<span class="hljs-property">plugins</span>.<span class="hljs-property">NativeBrowser</span>.<span class="hljs-title function_">closeTab</span>(state.<span class="hljs-property">nativeTabId</span>, <span class="hljs-literal">null</span>, <span class="hljs-literal">null</span>);
+    }
+    <span class="hljs-keyword">delete</span> tabsState[tabId];
+}
+
+<span class="hljs-comment">// În handler-ul tău de eveniment:</span>
+<span class="hljs-keyword">if</span> (event.<span class="hljs-property">type</span> === <span class="hljs-string">&#x27;tabCreated&#x27;</span>) {
+    <span class="hljs-keyword">const</span> pending = <span class="hljs-title class_">Object</span>.<span class="hljs-title function_">keys</span>(tabsState).<span class="hljs-title function_">find</span>(<span class="hljs-function"><span class="hljs-params">id</span> =&gt;</span> tabsState[id].<span class="hljs-property">pendingNative</span>);
+    <span class="hljs-keyword">if</span> (pending) {
+        tabsState[pending].<span class="hljs-property">nativeTabId</span>  = event.<span class="hljs-property">tabId</span>;
+        tabsState[pending].<span class="hljs-property">pendingNative</span> = <span class="hljs-literal">false</span>;
+    }
+}
+
+<span class="hljs-keyword">if</span> (event.<span class="hljs-property">type</span> === <span class="hljs-string">&#x27;titleChanged&#x27;</span>) {
+    <span class="hljs-keyword">const</span> jsTabId = <span class="hljs-title class_">Object</span>.<span class="hljs-title function_">keys</span>(tabsState)
+        .<span class="hljs-title function_">find</span>(<span class="hljs-function"><span class="hljs-params">id</span> =&gt;</span> tabsState[id].<span class="hljs-property">nativeTabId</span> === event.<span class="hljs-property">tabId</span>);
+    <span class="hljs-keyword">if</span> (jsTabId) {
+        tabsState[jsTabId].<span class="hljs-property">name</span> = event.<span class="hljs-property">title</span>;
+        <span class="hljs-title function_">updateTabChipLabel</span>(jsTabId, event.<span class="hljs-property">title</span>);
+    }
+}</code></pre></div><hr>
+<h3 id="gestionarea-target-blank-window-open">Gestionarea target=_blank / window.open()</h3>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">javascript</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs"><span class="hljs-keyword">if</span> (event.<span class="hljs-property">type</span> === <span class="hljs-string">&#x27;newTabRequested&#x27;</span>) {
+    <span class="hljs-title function_">addTab</span>(event.<span class="hljs-property">url</span>);
+}</code></pre></div><hr>
+<h3 id="overlay-de-eroare-cu-reincercare">Overlay de eroare cu reîncercare</h3>
+<p>Mapează codurile de eroare Android la mesaje prietenoase pentru utilizator:</p>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">javascript</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs"><span class="hljs-keyword">const</span> <span class="hljs-variable constant_">ERROR_TYPES</span> = {
+    <span class="hljs-attr">noInternet</span>: { <span class="hljs-attr">icon</span>: <span class="hljs-string">&#x27;📡&#x27;</span>, <span class="hljs-attr">title</span>: <span class="hljs-string">&#x27;Fără conexiune la internet&#x27;</span>,   <span class="hljs-attr">subtitle</span>: <span class="hljs-string">&#x27;Verifică Wi-Fi-ul sau datele și încearcă din nou.&#x27;</span> },
+    <span class="hljs-attr">refused</span>:    { <span class="hljs-attr">icon</span>: <span class="hljs-string">&#x27;🚫&#x27;</span>, <span class="hljs-attr">title</span>: <span class="hljs-string">&#x27;Conexiune refuzată&#x27;</span>,            <span class="hljs-attr">subtitle</span>: <span class="hljs-string">&#x27;Serverul poate fi oprit sau blochează accesul.&#x27;</span> },
+    <span class="hljs-attr">timeout</span>:    { <span class="hljs-attr">icon</span>: <span class="hljs-string">&#x27;⏱&#x27;</span>,  <span class="hljs-attr">title</span>: <span class="hljs-string">&#x27;Conexiunea a expirat&#x27;</span>,          <span class="hljs-attr">subtitle</span>: <span class="hljs-string">&#x27;Serverul a durat prea mult să răspundă.&#x27;</span> },
+    <span class="hljs-attr">ssl</span>:        { <span class="hljs-attr">icon</span>: <span class="hljs-string">&#x27;🔒&#x27;</span>, <span class="hljs-attr">title</span>: <span class="hljs-string">&#x27;Conexiunea securizată a eșuat&#x27;</span>, <span class="hljs-attr">subtitle</span>: <span class="hljs-string">&#x27;Această pagină are o problemă de securitate.&#x27;</span> },
+    <span class="hljs-attr">notFound</span>:   { <span class="hljs-attr">icon</span>: <span class="hljs-string">&#x27;🔍&#x27;</span>, <span class="hljs-attr">title</span>: <span class="hljs-string">&#x27;Pagina nu a fost găsită&#x27;</span>,       <span class="hljs-attr">subtitle</span>: <span class="hljs-string">&#x27;Această adresă nu există sau s-a mutat.&#x27;</span> },
+    <span class="hljs-attr">generic</span>:    { <span class="hljs-attr">icon</span>: <span class="hljs-string">&#x27;⚠&#x27;</span>,  <span class="hljs-attr">title</span>: <span class="hljs-string">&#x27;Pagină indisponibilă&#x27;</span>,          <span class="hljs-attr">subtitle</span>: <span class="hljs-string">&#x27;Această pagină nu poate fi încărcată acum.&#x27;</span> },
+};
+
+<span class="hljs-keyword">function</span> <span class="hljs-title function_">errorCodeToType</span>(<span class="hljs-params">code</span>) {
+    <span class="hljs-keyword">switch</span> (code) {
+        <span class="hljs-keyword">case</span> -<span class="hljs-number">2</span>: <span class="hljs-keyword">case</span> -<span class="hljs-number">6</span>: <span class="hljs-keyword">case</span> -<span class="hljs-number">8</span>:  <span class="hljs-keyword">return</span> <span class="hljs-string">&#x27;noInternet&#x27;</span>;
+        <span class="hljs-keyword">case</span> -<span class="hljs-number">5</span>:                    <span class="hljs-keyword">return</span> <span class="hljs-string">&#x27;refused&#x27;</span>;
+        <span class="hljs-keyword">case</span> -<span class="hljs-number">7</span>:                    <span class="hljs-keyword">return</span> <span class="hljs-string">&#x27;timeout&#x27;</span>;
+        <span class="hljs-keyword">case</span> -<span class="hljs-number">9</span>: <span class="hljs-keyword">case</span> -<span class="hljs-number">12</span>:          <span class="hljs-keyword">return</span> <span class="hljs-string">&#x27;ssl&#x27;</span>;
+        <span class="hljs-keyword">case</span> -<span class="hljs-number">10</span>: <span class="hljs-keyword">case</span> -<span class="hljs-number">11</span>:         <span class="hljs-keyword">return</span> <span class="hljs-string">&#x27;notFound&#x27;</span>;
+        <span class="hljs-attr">default</span>:                    <span class="hljs-keyword">return</span> <span class="hljs-string">&#x27;generic&#x27;</span>;
+    }
+}
+
+<span class="hljs-keyword">if</span> (event.<span class="hljs-property">type</span> === <span class="hljs-string">&#x27;pageError&#x27;</span>) {
+    <span class="hljs-keyword">const</span> type = <span class="hljs-title function_">errorCodeToType</span>(event.<span class="hljs-property">errorCode</span>);
+    <span class="hljs-keyword">const</span> cfg  = <span class="hljs-variable constant_">ERROR_TYPES</span>[type];
+
+    errorOverlay.<span class="hljs-property">style</span>.<span class="hljs-property">display</span> = <span class="hljs-string">&#x27;flex&#x27;</span>;
+    errorIcon.<span class="hljs-property">textContent</span>      = cfg.<span class="hljs-property">icon</span>;
+    errorTitle.<span class="hljs-property">textContent</span>     = cfg.<span class="hljs-property">title</span>;
+    errorSubtitle.<span class="hljs-property">textContent</span>  = cfg.<span class="hljs-property">subtitle</span>;
+
+    <span class="hljs-comment">// Ascunde vizualizarea nativă pentru ca overlay-ul de eroare să fie vizibil</span>
+    cordova.<span class="hljs-property">plugins</span>.<span class="hljs-property">NativeBrowser</span>.<span class="hljs-title function_">hide</span>(<span class="hljs-literal">null</span>, <span class="hljs-literal">null</span>);
+}
+
+retryBtn.<span class="hljs-title function_">addEventListener</span>(<span class="hljs-string">&#x27;click&#x27;</span>, <span class="hljs-function">() =&gt;</span> {
+    errorOverlay.<span class="hljs-property">style</span>.<span class="hljs-property">display</span> = <span class="hljs-string">&#x27;none&#x27;</span>;
+    cordova.<span class="hljs-property">plugins</span>.<span class="hljs-property">NativeBrowser</span>.<span class="hljs-title function_">show</span>(<span class="hljs-literal">null</span>, <span class="hljs-literal">null</span>);
+    cordova.<span class="hljs-property">plugins</span>.<span class="hljs-property">NativeBrowser</span>.<span class="hljs-title function_">reload</span>(<span class="hljs-literal">null</span>, <span class="hljs-literal">null</span>);
+});</code></pre></div><hr>
+<h3 id="descarcari-de-fisiere-cu-spinner-de-progres">Descărcări de fișiere cu spinner de progres</h3>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">javascript</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs"><span class="hljs-keyword">let</span> activeDownloads = <span class="hljs-number">0</span>;
+
+<span class="hljs-keyword">if</span> (event.<span class="hljs-property">type</span> === <span class="hljs-string">&#x27;downloadStarted&#x27;</span>) {
+    activeDownloads++;
+    <span class="hljs-title function_">showDownloadSpinner</span>();
+    <span class="hljs-title function_">showToast</span>(<span class="hljs-string">&#x27;Se descarcă...&#x27;</span>);
+}
+
+<span class="hljs-keyword">if</span> (event.<span class="hljs-property">type</span> === <span class="hljs-string">&#x27;downloadProgress&#x27;</span>) {
+    <span class="hljs-title function_">updateDownloadArc</span>(event.<span class="hljs-property">progress</span>); <span class="hljs-comment">// actualizează arcul SVG sau bara de progres</span>
+}
+
+<span class="hljs-keyword">if</span> (event.<span class="hljs-property">type</span> === <span class="hljs-string">&#x27;downloadFinished&#x27;</span>) {
+    activeDownloads = <span class="hljs-title class_">Math</span>.<span class="hljs-title function_">max</span>(<span class="hljs-number">0</span>, activeDownloads - <span class="hljs-number">1</span>);
+    <span class="hljs-keyword">if</span> (activeDownloads === <span class="hljs-number">0</span>) <span class="hljs-title function_">hideDownloadSpinner</span>();
+    <span class="hljs-title function_">showToast</span>(<span class="hljs-string">&#x27;✓ Salvat în Descărcări: &#x27;</span> + event.<span class="hljs-property">path</span>);
+}
+
+<span class="hljs-keyword">if</span> (event.<span class="hljs-property">type</span> === <span class="hljs-string">&#x27;downloadError&#x27;</span>) {
+    activeDownloads = <span class="hljs-title class_">Math</span>.<span class="hljs-title function_">max</span>(<span class="hljs-number">0</span>, activeDownloads - <span class="hljs-number">1</span>);
+    <span class="hljs-keyword">if</span> (activeDownloads === <span class="hljs-number">0</span>) <span class="hljs-title function_">hideDownloadSpinner</span>();
+    <span class="hljs-title function_">showToast</span>(<span class="hljs-string">&#x27;✗ Descărcare eșuată: &#x27;</span> + event.<span class="hljs-property">path</span>);
+}</code></pre></div><hr>
+<h3 id="panou-de-sugestii-ascunde-nativul-in-timp-ce-afisezi-interfata-js">Panou de sugestii (ascunde nativul în timp ce afișezi interfața JS)</h3>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">javascript</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs"><span class="hljs-keyword">let</span> suggPanelPointerDown = <span class="hljs-literal">false</span>;
+suggPanel.<span class="hljs-title function_">addEventListener</span>(<span class="hljs-string">&#x27;pointerdown&#x27;</span>,   <span class="hljs-function">() =&gt;</span> { suggPanelPointerDown = <span class="hljs-literal">true</span>;  });
+suggPanel.<span class="hljs-title function_">addEventListener</span>(<span class="hljs-string">&#x27;pointerup&#x27;</span>,     <span class="hljs-function">() =&gt;</span> { suggPanelPointerDown = <span class="hljs-literal">false</span>; });
+suggPanel.<span class="hljs-title function_">addEventListener</span>(<span class="hljs-string">&#x27;pointercancel&#x27;</span>, <span class="hljs-function">() =&gt;</span> { suggPanelPointerDown = <span class="hljs-literal">false</span>; });
+
+<span class="hljs-keyword">function</span> <span class="hljs-title function_">showSuggestions</span>(<span class="hljs-params"></span>) {
+    cordova.<span class="hljs-property">plugins</span>.<span class="hljs-property">NativeBrowser</span>.<span class="hljs-title function_">hide</span>(<span class="hljs-literal">null</span>, <span class="hljs-literal">null</span>);
+    suggPanel.<span class="hljs-property">style</span>.<span class="hljs-property">display</span> = <span class="hljs-string">&#x27;block&#x27;</span>;
+}
+
+<span class="hljs-keyword">function</span> <span class="hljs-title function_">hideSuggestions</span>(<span class="hljs-params"></span>) {
+    suggPanel.<span class="hljs-property">style</span>.<span class="hljs-property">display</span> = <span class="hljs-string">&#x27;none&#x27;</span>;
+    cordova.<span class="hljs-property">plugins</span>.<span class="hljs-property">NativeBrowser</span>.<span class="hljs-title function_">show</span>(<span class="hljs-literal">null</span>, <span class="hljs-literal">null</span>);
+}
+
+urlInput.<span class="hljs-title function_">addEventListener</span>(<span class="hljs-string">&#x27;focus&#x27;</span>, showSuggestions);
+urlInput.<span class="hljs-title function_">addEventListener</span>(<span class="hljs-string">&#x27;blur&#x27;</span>, <span class="hljs-function">() =&gt;</span> {
+    <span class="hljs-built_in">setTimeout</span>(<span class="hljs-function">() =&gt;</span> {
+        <span class="hljs-keyword">if</span> (!suggPanelPointerDown) <span class="hljs-title function_">hideSuggestions</span>();
+    }, <span class="hljs-number">150</span>); <span class="hljs-comment">// așteaptă să vezi dacă utilizatorul a atins o sugestie</span>
+});</code></pre></div><hr>
+<h3 id="mod-kiosk-blocat-la-un-url-fara-interfata-browser">Mod kiosk (blocat la un URL, fără interfață browser)</h3>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">javascript</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs">cordova.<span class="hljs-property">plugins</span>.<span class="hljs-property">NativeBrowser</span>.<span class="hljs-title function_">open</span>(
+    <span class="hljs-string">&#x27;https://aplicatia-ta-interna.com&#x27;</span>,
+    <span class="hljs-number">0</span>, <span class="hljs-number">0</span>, screen.<span class="hljs-property">width</span>, screen.<span class="hljs-property">height</span>,
+    handleBrowserEvent,
+    <span class="hljs-literal">null</span>
+);
+
+<span class="hljs-comment">// Ascunde toată interfața browserului</span>
+tabsBar.<span class="hljs-property">style</span>.<span class="hljs-property">display</span>      = <span class="hljs-string">&#x27;none&#x27;</span>;
+urlBar.<span class="hljs-property">style</span>.<span class="hljs-property">display</span>       = <span class="hljs-string">&#x27;none&#x27;</span>;
+bookmarkBar.<span class="hljs-property">style</span>.<span class="hljs-property">display</span>  = <span class="hljs-string">&#x27;none&#x27;</span>;</code></pre></div><hr>
+<h3 id="redimensionare-la-schimbarea-layout-ului">Redimensionare la schimbarea layout-ului</h3>
+<p>Când o bară de instrumente apare/dispare sau tastatura se deschide:</p>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">javascript</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs"><span class="hljs-keyword">function</span> <span class="hljs-title function_">onToolbarToggle</span>(<span class="hljs-params">toolbarVisible</span>) {
+    <span class="hljs-keyword">const</span> topOffset = toolbarVisible ? <span class="hljs-number">56</span> : <span class="hljs-number">0</span>;
+    cordova.<span class="hljs-property">plugins</span>.<span class="hljs-property">NativeBrowser</span>.<span class="hljs-title function_">setRect</span>(
+        <span class="hljs-number">0</span>, topOffset,
+        screen.<span class="hljs-property">width</span>, screen.<span class="hljs-property">height</span> - topOffset,
+        <span class="hljs-literal">null</span>, <span class="hljs-literal">null</span>
+    );
+}</code></pre></div><hr>
+<h3 id="butonul-hardware-inapoi-din-android">Butonul hardware Înapoi din Android</h3>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">javascript</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs"><span class="hljs-variable language_">document</span>.<span class="hljs-title function_">addEventListener</span>(<span class="hljs-string">&#x27;backbutton&#x27;</span>, <span class="hljs-keyword">function</span>(<span class="hljs-params">e</span>) {
+    <span class="hljs-keyword">const</span> state = tabsState[activeTabId];
+    <span class="hljs-keyword">if</span> (state?.<span class="hljs-property">canGoBack</span>) {
+        e.<span class="hljs-title function_">preventDefault</span>();
+        cordova.<span class="hljs-property">plugins</span>.<span class="hljs-property">NativeBrowser</span>.<span class="hljs-title function_">goBack</span>(<span class="hljs-literal">null</span>, <span class="hljs-literal">null</span>);
+    }
+}, <span class="hljs-literal">false</span>);</code></pre></div><hr>
+<h3 id="inregistrarea-istoricului-de-navigare">Înregistrarea istoricului de navigare</h3>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">javascript</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs"><span class="hljs-keyword">if</span> (event.<span class="hljs-property">type</span> === <span class="hljs-string">&#x27;pageFinished&#x27;</span>) {
+    <span class="hljs-title class_">HistoryDB</span>.<span class="hljs-title function_">record</span>({
+        <span class="hljs-attr">url</span>:       event.<span class="hljs-property">url</span>,
+        <span class="hljs-attr">name</span>:      currentPageTitle,
+        <span class="hljs-attr">favicon</span>:   currentFavicon,
+        <span class="hljs-attr">visitedAt</span>: <span class="hljs-title class_">Date</span>.<span class="hljs-title function_">now</span>()
+    });
+}</code></pre></div><hr>
+<h3 id="normalizarea-url-urilor">Normalizarea URL-urilor</h3>
+<p>Plugin-ul normalizează URL-urile intern (adaugă <code>https://</code>, convertește cuvinte simple în căutări Google). Stratul tău JS poate replica acest comportament:</p>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">javascript</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs"><span class="hljs-keyword">function</span> <span class="hljs-title function_">normalizeUrl</span>(<span class="hljs-params">val</span>) {
+    val = (val || <span class="hljs-string">&#x27;&#x27;</span>).<span class="hljs-title function_">trim</span>();
+    <span class="hljs-keyword">if</span> (!val) <span class="hljs-keyword">return</span> <span class="hljs-string">&#x27;https://www.google.com&#x27;</span>;
+    <span class="hljs-keyword">if</span> (<span class="hljs-regexp">/^https?:\/\//i</span>.<span class="hljs-title function_">test</span>(val)) <span class="hljs-keyword">return</span> val;
+    <span class="hljs-keyword">if</span> (<span class="hljs-regexp">/^[a-z0-9\-]+(\.[a-z0-9\-]+)+/i</span>.<span class="hljs-title function_">test</span>(val)) <span class="hljs-keyword">return</span> <span class="hljs-string">&#x27;https://&#x27;</span> + val;
+    <span class="hljs-keyword">return</span> <span class="hljs-string">&#x27;https://www.google.com/search?q=&#x27;</span> + <span class="hljs-built_in">encodeURIComponent</span>(val);
+}</code></pre></div><hr>
+<h2 id="structura-obiectului-eveniment">Structura obiectului eveniment</h2>
+<div class="code-block"><div class="cb-header"><span class="cb-lang">javascript</span><button type="button" class="cb-copy" data-copy aria-label="Copy"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667 -2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1 -2.667 2.667h-8.666a2.667 2.667 0 0 1 -2.667 -2.667l0 -8.666" /> <path d="M4.012 16.737a2.005 2.005 0 0 1 -1.012 -1.737v-10c0 -1.1 .9 -2 2 -2h10c.75 0 1.158 .385 1.5 1" /></svg></button></div><pre class="cb-pre"><code class="hljs">{
+    <span class="hljs-comment">// Întotdeauna prezent</span>
+    <span class="hljs-attr">type</span>:  <span class="hljs-string">&quot;pageFinished&quot;</span>,
+    <span class="hljs-attr">tabId</span>: <span class="hljs-string">&quot;tab-1&quot;</span>,
+    <span class="hljs-attr">url</span>:   <span class="hljs-string">&quot;https://example.com&quot;</span>,
+
+    <span class="hljs-comment">// Doar pentru titleChanged</span>
+    <span class="hljs-attr">title</span>: <span class="hljs-string">&quot;Titlul paginii&quot;</span>,
+
+    <span class="hljs-comment">// Doar pentru navState</span>
+    <span class="hljs-attr">canGoBack</span>:    <span class="hljs-literal">true</span>,
+    <span class="hljs-attr">canGoForward</span>: <span class="hljs-literal">false</span>,
+
+    <span class="hljs-comment">// Doar pentru pageError</span>
+    <span class="hljs-attr">errorCode</span>:   -<span class="hljs-number">2</span>,
+    <span class="hljs-attr">description</span>: <span class="hljs-string">&quot;net::ERR_INTERNET_DISCONNECTED&quot;</span>,
+
+    <span class="hljs-comment">// Evenimente de descărcare</span>
+    <span class="hljs-attr">mimetype</span>:      <span class="hljs-string">&quot;application/pdf&quot;</span>,
+    <span class="hljs-attr">disposition</span>:   <span class="hljs-string">&quot;attachment; filename=report.pdf&quot;</span>,
+    <span class="hljs-attr">contentLength</span>: <span class="hljs-number">204800</span>,
+    <span class="hljs-attr">progress</span>:      <span class="hljs-number">75</span>,       <span class="hljs-comment">// 0–100, sau -1 dacă dimensiunea totală este necunoscută</span>
+    <span class="hljs-attr">path</span>:          <span class="hljs-string">&quot;file:///storage/emulated/0/Download/report.pdf&quot;</span>
+}</code></pre></div><hr>
+<h2 id="functionalitati">Funcționalități</h2>
+<ul>
+<li>Overlay nativ Android WebView (deasupra Cordova, nu un iframe)</li>
+<li>Gestionare completă a taburilor cu mapare asincronă a ID-ului de tab nativ</li>
+<li>Descărcări de fișiere prin Android <code>DownloadManager</code> cu sondare a progresului la fiecare secundă</li>
+<li>Meniu contextual la apăsare lungă — deschide imagine/link în tab nou, salvează imagine, copiază URL</li>
+<li>Fullscreen video (<code>onShowCustomView</code> / <code>onHideCustomView</code>)</li>
+<li>Interceptarea <code>target=&quot;_blank&quot;</code> și <code>window.open()</code></li>
+<li>Gestionarea erorilor SSL cu raportare de evenimente</li>
+<li>Starea înapoi/înainte per tab prin evenimente <code>navState</code></li>
+<li>Agent utilizator desktop implicit (Chrome 124 pe Windows)</li>
+<li>Zoom prin ciupire (controale ascunse)</li>
+<li>Conținut mixt permis</li>
+</ul>
+<hr>
+<h2 id="note">Note</h2>
+<ul>
+<li>Doar Android.</li>
+<li>Overlay-ul se redă <strong>deasupra</strong> WebView-ului Cordova — nu este un iframe sau InAppBrowser.</li>
+<li>Toate coordonatele și dimensiunile sunt în <strong>dp</strong> (pixeli independenți de densitate).</li>
+<li>Apelează întotdeauna <code>hide()</code> înainte de a afișa orice overlay HTML pentru ca vizualizarea nativă să nu-l acopere.</li>
+<li><code>newTab()</code> este asincron — așteaptă întotdeauna <code>tabCreated</code> pentru a obține ID-ul de tab nativ înainte de a apela <code>switchTab()</code> sau <code>closeTab()</code>.</li>
+</ul>
+<hr>
+<h2 id="licenta">Licență</h2>
+<p>MIT</p>
+</div></div></div>
+<div class="proj-tabs"><div class="proj-tabs-bar" role="tablist"><button class="proj-tab-btn active" type="button" role="tab" data-tab="versions" aria-selected="true"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3v4a1 1 0 0 0 1 1h4" /> <path d="M17 21h-10a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h7l5 5v11a2 2 0 0 1 -2 2" /></svg><span>Versions</span><span class="proj-tab-count">1</span></button><button class="proj-tab-btn" type="button" role="tab" data-tab="code" aria-selected="false"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 8l-4 4l4 4" /> <path d="M17 8l4 4l-4 4" /> <path d="M14 4l-4 16" /></svg><span>Code</span></button></div>
+<div class="proj-tab-panel" data-panel="versions"><div class="ver-timeline"><div class="ver-item ver-latest"><div class="ver-dot-col"><div class="ver-dot ver-dot-latest"></div></div>
+<div class="ver-content"><div class="ver-top"><span class="ver-tag">v1.0.0</span><span class="ver-latest-badge">Latest</span><span class="ver-date" data-rel="1785102749">26 July 2026</span></div>
+<div class="ver-note">Release initial</div>
+<div class="ver-file-row"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3v4a1 1 0 0 0 1 1h4" /> <path d="M17 21h-10a2 2 0 0 1 -2 -2v-14a2 2 0 0 1 2 -2h7l5 5v11a2 2 0 0 1 -2 2" /></svg><span class="ver-file-name">cordova-plugin-native-browser-main.zip</span><span class="ver-commit">a81ccc3e</span>
+<a class="ver-dl-btn" href="https://github.com/floringhitun223/cordova-plugin-native-browser/archive/refs/heads/main.zip" target="_blank" rel="noopener" data-dl="cordova-plugin-native-browser" data-dl-label="v1.0.0" title="Download" aria-label="Download v1.0.0"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2 -2v-2" /> <path d="M7 11l5 5l5 -5" /> <path d="M12 4l0 12" /></svg></a></div></div></div></div></div>
+<div class="proj-tab-panel" data-panel="code" hidden><div class="proj-code-panel" id="proj-code-panel" data-repo="https://github.com/floringhitun223/cordova-plugin-native-browser"></div></div>
+</div>
+</article></main>
+<footer class="site-footer">
+<div class="site-footer-inner">
+<div><div class="footer-brand"><a class="footer-logo" href="/en/"><span class="brand-txt"><em>Florin</em>Dev</span></a></div><div class="footer-tag">Independent software, modding and localization projects.</div></div>
+<div class="footer-links"><a href="/en/">Home</a><a href="/en/projects/">Projects</a><a href="/en/about/">About</a><a href="/en/privacy/">Privacy</a><a href="/en/terms/">Terms</a><button type="button" class="footer-privacy-btn" data-privacy>Cookie settings</button></div>
+<div class="footer-social"><a class="footer-social-btn" href="https://github.com/floringhitun223" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/></svg></a><a class="footer-social-btn" href="https://discord.com/users/snailman12" target="_blank" rel="noopener" title="Discord" aria-label="Discord"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057c.002.022.015.043.031.056a19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03z"/></svg></a><a class="footer-social-btn" href="https://www.youtube.com/@tommy-verceti223" target="_blank" rel="noopener" title="YouTube" aria-label="YouTube"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a></div>
+<div class="footer-extra"><div class="fx-row"><span class="fx-item"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10" /> <path d="M3 7l9 6l9 -6" /></svg><a href="mailto:florinnghitun@gmail.com">florinnghitun@gmail.com</a></span></div></div>
+<div class="footer-copy">&copy; 2026 FlorinDev. All rights reserved.</div>
+</div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
